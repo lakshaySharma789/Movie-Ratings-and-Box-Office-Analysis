@@ -1,0 +1,595 @@
+movie_id,title,release_date,release_year,genres,director,country,language,runtime_min,budget_usd,revenue_usd,rating,votes,primary_genre,genre_count,profit_usd,roi,rating_band,budget_band,decade
+1,The Midnight Harbour,2007-01-25,2007,Comedy|Adventure,Priya Costa,India,Hindi,137.0,,145763424.0,6.7,61644,Comedy,2,,,Good,,2000
+2,The Hidden Kingdom,2010-06-19,2010,Adventure|Animation,Noah Garcia,Germany,German,118.0,72617273.0,149377516.0,7.8,39178,Adventure,2,76760243.0,1.0571,Excellent,High,2010
+3,The Paper Lantern,2007-07-09,2007,Adventure|Sci-Fi,Ines Singh,USA,English,128.0,69585601.0,320841671.0,7.1,157757,Adventure,2,251256070.0,3.6107,Good,High,2000
+4,The Crimson River,2010-09-09,2010,Horror|Comedy,Lena Park,Japan,Japanese,137.0,13498130.0,30279119.0,6.2,53393,Horror,2,16780989.0,1.2432,Average,Low,2010
+5,The Hidden Horizon,2024-01-22,2024,Action,Sofia Muller,India,Hindi,99.0,,93144043.0,5.9,108707,Action,1,,,Average,,2020
+6,The Distant Signal 4,2014-03-12,2014,Action,Priya Sharma,India,Hindi,155.0,46372280.0,339770211.0,7.4,164310,Action,1,293397931.0,6.327,Good,Medium,2010
+7,The Radiant Harbour 7,2009-09-25,2009,Comedy|Adventure|Thriller,Noah Rossi,Australia,English,72.0,33133799.0,33180856.0,5.4,30781,Comedy,3,47057.0,0.0014,Poor,Medium,2000
+8,The Burning Fortress,2014-02-17,2014,Adventure|Animation,Ines Muller,South Korea,Korean,120.0,110007917.0,522172788.0,7.0,145378,Adventure,2,412164871.0,3.7467,Good,High,2010
+9,The Electric Labyrinth 9,2007-07-24,2007,Romance,Felix Kim,USA,English,123.0,8024115.0,43145489.0,5.9,29280,Romance,1,35121374.0,4.377,Average,Low,2000
+10,The Electric Labyrinth,2013-07-02,2013,Animation|Crime,Priya Park,UK,English,112.0,121016898.0,873386921.0,7.8,29977,Animation,2,752370023.0,6.2171,Excellent,High,2010
+11,The Frozen Circuit,2014-08-17,2014,Crime|Thriller,Priya Novak,USA,English,119.0,35640090.0,,7.2,220314,Crime,2,,,Good,Medium,2010
+12,The Golden Mirror 3,2021-11-10,2021,Comedy|Crime,Ravi Singh,USA,English,127.0,55128519.0,231896234.0,6.2,149645,Comedy,2,176767715.0,3.2065,Average,Medium,2020
+13,The Golden Harbour,2018-11-17,2018,Adventure|Crime,Aarav Rossi,USA,English,118.0,54134548.0,138584181.0,7.5,270981,Adventure,2,84449633.0,1.56,Excellent,Medium,2010
+14,The Midnight Voyage 3,2023-07-27,2023,Sci-Fi|Crime,Mateo Novak,USA,English,99.0,155048451.0,435000906.0,6.6,20764,Sci-Fi,2,279952455.0,1.8056,Good,High,2020
+15,The Hidden Circuit 9,2017-09-28,2017,Horror,Lena Patel,USA,English,114.0,8153527.0,15886119.0,5.8,101346,Horror,1,7732592.0,0.9484,Average,Low,2010
+16,The Paper Mirror,2005-08-08,2005,Horror|Drama,Noah Weber,USA,English,95.0,7180017.0,,5.9,37631,Horror,2,,,Average,Low,2000
+17,The Paper River 5,2012-05-02,2012,Drama|Adventure,Sofia Costa,USA,English,148.0,10685658.0,,5.4,28969,Drama,2,,,Poor,Low,2010
+18,The Distant Melody,2016-06-22,2016,Adventure|Crime,Sofia Rossi,USA,English,76.0,277361366.0,549479079.0,6.6,101341,Adventure,2,272117713.0,0.9811,Good,High,2010
+19,The Scarlet Monsoon,2009-10-20,2009,Sci-Fi|Horror,Felix Weber,USA,English,137.0,56498799.0,107060933.0,7.5,118248,Sci-Fi,2,50562134.0,0.8949,Excellent,Medium,2000
+20,The Electric Horizon,2023-01-08,2023,Animation,Clara Garcia,USA,English,142.0,152136406.0,535203169.0,9.1,306062,Animation,1,383066763.0,2.5179,Excellent,High,2020
+21,The Wild Kingdom,2012-08-05,2012,Romance|Animation,Unknown,South Korea,Korean,118.0,26447331.0,42084901.0,6.2,125442,Romance,2,15637570.0,0.5913,Average,Medium,2010
+22,The Lonely Summit,2016-02-23,2016,Horror,Zara Ali,USA,English,143.0,10742576.0,80611025.0,6.0,43393,Horror,1,69868449.0,6.5039,Average,Low,2010
+23,The Distant Labyrinth 4,2007-12-01,2007,Horror,Omar Nair,India,Hindi,105.0,4378933.0,6700554.0,5.2,5403,Horror,1,2321621.0,0.5302,Poor,Low,2000
+24,The Burning Lantern,2013-03-27,2013,Sci-Fi,Ravi Patel,USA,English,135.0,117743676.0,174621277.0,7.2,220812,Sci-Fi,1,56877601.0,0.4831,Good,High,2010
+25,The Crystal Harbour,2018-07-09,2018,Thriller|Horror,Liam Nair,USA,English,118.0,19107928.0,,7.6,35611,Thriller,2,,,Excellent,Low,2010
+26,The Crystal Empire,2011-12-09,2011,Comedy,Ananya Brown,USA,English,107.0,64940195.0,54622517.0,7.0,129461,Comedy,1,-10317678.0,-0.1589,Good,High,2010
+27,The Midnight Mirror,2003-05-28,2003,Thriller|Crime,Sofia Novak,France,French,106.0,69275402.0,470739621.0,7.3,76470,Thriller,2,401464219.0,5.7952,Good,High,2000
+28,The Scarlet Archive 7,2000-08-15,2000,Horror,Lena Muller,India,Hindi,126.0,31485619.0,184158725.0,4.7,10496,Horror,1,152673106.0,4.849,Poor,Medium,2000
+29,The Paper Garden 9,2007-05-18,2007,Romance,Aarav Tanaka,India,Hindi,134.0,12325570.0,22906096.0,6.3,20805,Romance,1,10580526.0,0.8584,Average,Low,2000
+30,The Scarlet Compass,2007-07-24,2007,Romance,Felix Dubois,India,Hindi,145.0,25345360.0,38361489.0,6.9,125686,Romance,1,13016129.0,0.5136,Good,Medium,2000
+31,The Iron Lantern 3,2023-04-10,2023,Comedy|Thriller,Ines Dubois,Australia,English,94.0,48954324.0,253892378.0,6.5,49519,Comedy,2,204938054.0,4.1863,Good,Medium,2020
+32,The Silent Labyrinth 2,2001-08-04,2001,Sci-Fi|Animation,Liam Park,USA,English,113.0,118114033.0,,7.7,111143,Sci-Fi,2,,,Excellent,High,2000
+33,The Wild Empire 6,2002-10-02,2002,Comedy|Romance,Sofia Tanaka,USA,English,108.0,43836249.0,,5.6,42336,Comedy,2,,,Average,Medium,2000
+34,The Iron Garden 4,2017-11-19,2017,Adventure|Romance,Noah Costa,Australia,English,146.0,116368223.0,728879477.0,7.1,47126,Adventure,2,612511254.0,5.2636,Good,High,2010
+35,The Paper Voyage,2004-07-24,2004,Adventure|Drama,Felix Muller,India,Hindi,133.0,74633630.0,140577626.0,6.6,16409,Adventure,2,65943996.0,0.8836,Good,High,2000
+36,The Paper Orchard,2000-08-12,2000,Crime,Lena Singh,Australia,English,118.0,14129359.0,114867501.0,6.5,41869,Crime,1,100738142.0,7.1297,Good,Low,2000
+37,The Midnight Mirror 9,2009-09-15,2009,Horror,Lena Novak,France,French,164.0,9491259.0,20644979.0,5.0,12568,Horror,1,11153720.0,1.1752,Poor,Low,2000
+38,The Burning Summit,2020-02-08,2020,Romance,Sofia Weber,India,Hindi,124.0,44424383.0,35940772.0,5.5,88031,Romance,1,-8483611.0,-0.191,Average,Medium,2020
+39,The Hidden Compass,2009-02-09,2009,Sci-Fi,Lena Singh,USA,English,115.0,92972992.0,112506160.0,6.5,138119,Sci-Fi,1,19533168.0,0.2101,Good,High,2000
+40,The Shadow Circuit,2009-04-23,2009,Crime,Ines Park,Australia,English,,127930547.0,126885859.0,6.2,36618,Crime,1,-1044688.0,-0.0082,Average,High,2000
+41,The Scarlet Empire 9,2022-12-05,2022,Horror|Animation,Lena Patel,UK,English,88.0,4242352.0,24309642.0,4.6,6289,Horror,2,20067290.0,4.7302,Poor,Low,2020
+42,The Iron Monsoon,2012-07-04,2012,Adventure,Sofia Weber,Japan,Japanese,144.0,180159243.0,5132013515.0,6.3,35299,Adventure,1,4951854272.0,27.486,Average,High,2010
+43,The Velvet Harbour 2,2009-10-05,2009,Drama|Animation,Ines Weber,UK,English,124.0,,54919053.0,7.5,161448,Drama,2,,,Excellent,,2000
+44,The Lonely Circuit,2014-07-28,2014,Crime,Clara Kim,USA,English,95.0,,69312706.0,6.1,38893,Crime,1,,,Average,,2010
+45,The Wild Archive,2022-04-20,2022,Crime|Romance,Ananya Ali,USA,English,105.0,50418463.0,196228645.0,7.1,175697,Crime,2,145810182.0,2.892,Good,Medium,2020
+46,The Gentle Circuit,2023-03-07,2023,Animation,Kenji Dubois,Japan,Japanese,122.0,119226106.0,597759903.0,6.4,103557,Animation,1,478533797.0,4.0137,Average,High,2020
+47,The Iron Mirror 9,2009-02-15,2009,Drama,Ananya Muller,USA,English,92.0,7938489.0,14991383.0,6.9,111920,Drama,1,7052894.0,0.8884,Good,Low,2000
+48,The Burning Signal,2015-01-02,2015,Action,Zara Nair,USA,English,86.0,48689226.0,113319658.0,5.9,22835,Action,1,64630432.0,1.3274,Average,Medium,2010
+49,The Paper Labyrinth 9,2011-04-28,2011,Sci-Fi|Animation,Ananya Kim,UK,English,77.0,279814948.0,287249426.0,5.5,75388,Sci-Fi,2,7434478.0,0.0266,Average,High,2010
+50,The Burning Labyrinth,2020-09-07,2020,Drama|Crime,Noah Ali,USA,English,88.0,20145962.0,33693519.0,6.6,76025,Drama,2,13547557.0,0.6725,Good,Medium,2020
+51,The Hidden Summit 4,2004-07-17,2004,Sci-Fi|Animation,Sofia Garcia,USA,English,142.0,144254321.0,476597697.0,6.1,50417,Sci-Fi,2,332343376.0,2.3039,Average,High,2000
+52,The Burning Horizon,2014-02-11,2014,Sci-Fi|Action,Kenji Garcia,UK,English,141.0,391324619.0,1172542460.0,6.6,36758,Sci-Fi,2,781217841.0,1.9963,Good,High,2010
+53,The Gentle Orchard,2010-04-14,2010,Horror,Ravi Ali,Japan,Japanese,131.0,9080986.0,152246637.0,7.1,94081,Horror,1,143165651.0,15.7654,Good,Low,2010
+54,The Lonely Frontier,2003-07-28,2003,Drama|Crime,Maya Rossi,France,French,101.0,77403676.0,48690814.0,6.2,66573,Drama,2,-28712862.0,-0.3709,Average,High,2000
+55,The Electric Voyage,2007-05-01,2007,Adventure|Thriller,Priya Muller,South Korea,Korean,72.0,175814079.0,572759127.0,7.5,162999,Adventure,2,396945048.0,2.2578,Excellent,High,2000
+56,The Velvet Monsoon,2005-12-11,2005,Animation,Liam Novak,USA,English,118.0,25334759.0,73921561.0,8.8,84238,Animation,1,48586802.0,1.9178,Excellent,Medium,2000
+57,The Gentle Empire,2008-11-10,2008,Romance,Maya Ali,UK,English,,16395431.0,38048561.0,6.7,71624,Romance,1,21653130.0,1.3207,Good,Low,2000
+58,The Gentle Empire 6,2006-06-03,2006,Animation,Omar Novak,France,French,116.0,32837663.0,142286121.0,7.0,84894,Animation,1,109448458.0,3.333,Good,Medium,2000
+59,The Lonely Garden,2018-02-14,2018,Horror,Sofia Ali,Germany,German,114.0,10303835.0,121997360.0,6.7,99483,Horror,1,111693525.0,10.84,Good,Low,2010
+60,The Frozen Horizon 6,2023-11-16,2023,Drama|Animation|Adventure,Ravi Weber,USA,English,91.0,25256970.0,21616266.0,7.4,222456,Drama,3,-3640704.0,-0.1441,Good,Medium,2020
+61,The Wild Summit 7,2004-11-28,2004,Romance|Sci-Fi,Unknown,USA,English,118.0,38076510.0,91178818.0,6.5,64549,Romance,2,53102308.0,1.3946,Good,Medium,2000
+62,The Wild Kingdom 9,2016-07-14,2016,Animation,Felix Novak,Germany,German,72.0,102841582.0,432601395.0,6.7,154211,Animation,1,329759813.0,3.2065,Good,High,2010
+63,The Distant Garden 8,2009-07-21,2009,Crime,Felix Patel,USA,English,127.0,21812960.0,50193417.0,7.6,173862,Crime,1,28380457.0,1.3011,Excellent,Medium,2000
+64,The Shadow Garden,2013-12-17,2013,Sci-Fi|Drama,Maya Singh,India,Hindi,97.0,218125326.0,228202393.0,7.1,188633,Sci-Fi,2,10077067.0,0.0462,Good,High,2010
+65,The Gentle Voyage,2004-04-10,2004,Animation|Comedy,Clara Tanaka,USA,English,72.0,33326317.0,241965056.0,7.0,69411,Animation,2,208638739.0,6.2605,Good,Medium,2000
+66,The Wild Fortress,2009-12-28,2009,Horror,Sofia Rossi,Australia,English,84.0,6378860.0,5245098.0,4.6,5477,Horror,1,-1133762.0,-0.1777,Poor,Low,2000
+67,The Broken Circuit,2016-02-27,2016,Animation|Crime,Felix Patel,USA,English,124.0,197157450.0,657279172.0,6.7,43332,Animation,2,460121722.0,2.3338,Good,High,2010
+68,The Velvet Compass,2004-02-04,2004,Romance|Action,Clara Sharma,India,Hindi,96.0,20933882.0,29602599.0,6.8,98630,Romance,2,8668717.0,0.4141,Good,Medium,2000
+69,The Wild River,2009-09-01,2009,Horror|Drama,Omar Nair,Australia,English,142.0,7742009.0,,8.0,40369,Horror,2,,,Excellent,Low,2000
+70,The Frozen Archive 2,2011-12-16,2011,Adventure|Animation,Priya Patel,UK,English,119.0,138054787.0,1016337302.0,7.9,46816,Adventure,2,878282515.0,6.3618,Excellent,High,2010
+71,The Lonely Empire 2,2006-12-15,2006,Action|Drama,Omar Singh,Germany,German,131.0,23233034.0,61210284.0,6.9,159471,Action,2,37977250.0,1.6346,Good,Medium,2000
+72,The Radiant Compass,2016-10-23,2016,Crime,Lena Brown,USA,English,87.0,11418398.0,28701600.0,7.6,207616,Crime,1,17283202.0,1.5136,Excellent,Low,2010
+73,The Burning Fortress 7,2019-02-08,2019,Horror|Action|Sci-Fi,Ananya Dubois,USA,English,72.0,5374577.0,4813021.0,5.1,28783,Horror,3,-561556.0,-0.1045,Poor,Low,2010
+74,The Wild Empire,2021-07-18,2021,Romance,Sofia Muller,UK,English,107.0,,50312789.0,5.9,99678,Romance,1,,,Average,,2020
+75,The Lonely Kingdom,2009-02-18,2009,Romance|Animation,Zara Rossi,USA,English,115.0,10712643.0,119191834.0,6.4,114219,Romance,2,108479191.0,10.1263,Average,Low,2000
+76,The Broken Archive,2003-07-27,2003,Comedy,Liam Patel,USA,English,101.0,28956393.0,48505818.0,5.6,67415,Comedy,1,19549425.0,0.6751,Average,Medium,2000
+77,The Golden Fortress,2016-06-17,2016,Drama|Thriller,Zara Garcia,France,French,115.0,9621200.0,16946084.0,7.7,99722,Drama,2,7324884.0,0.7613,Excellent,Low,2010
+78,The Crystal Circuit 6,2019-10-21,2019,Sci-Fi|Animation,Aarav Nair,India,Hindi,78.0,121743252.0,528189827.0,5.7,96478,Sci-Fi,2,406446575.0,3.3386,Average,High,2010
+79,The Crystal Lantern,2009-07-05,2009,Romance|Horror,Ananya Kim,Germany,German,140.0,15936997.0,18945726.0,7.0,73604,Romance,2,3008729.0,0.1888,Good,Low,2000
+80,The Lonely Signal 5,2004-04-07,2004,Adventure|Romance,Ananya Novak,UK,English,,56197650.0,175195938.0,7.9,34949,Adventure,2,118998288.0,2.1175,Excellent,Medium,2000
+81,The Radiant Summit,2020-09-10,2020,Romance|Action,Liam Park,USA,English,74.0,10801594.0,20398830.0,6.5,101567,Romance,2,9597236.0,0.8885,Good,Low,2020
+82,The Crystal Circuit,2019-03-23,2019,Thriller|Adventure,Felix Nair,USA,English,98.0,67629496.0,118407950.0,8.1,218814,Thriller,2,50778454.0,0.7508,Excellent,High,2010
+83,The Hidden Summit,2004-08-27,2004,Drama,Aarav Dubois,India,Hindi,87.0,13976636.0,44359439.0,7.9,98575,Drama,1,30382803.0,2.1738,Excellent,Low,2000
+84,The Midnight Melody,2023-11-08,2023,Action,Maya Kim,USA,English,119.0,,414402247.0,7.5,88360,Action,1,,,Excellent,,2020
+85,The Lonely Monsoon,2013-03-15,2013,Comedy|Sci-Fi,Felix Dubois,USA,English,123.0,44291722.0,79449126.0,6.9,137174,Comedy,2,35157404.0,0.7938,Good,Medium,2010
+86,The Iron Summit,2007-12-09,2007,Crime,Zara Kim,Australia,English,126.0,70233552.0,298925939.0,7.0,107216,Crime,1,228692387.0,3.2562,Good,High,2000
+87,The Crystal Frontier,2012-09-09,2012,Drama,Mateo Patel,USA,English,92.0,15300348.0,37562747.0,7.1,42513,Drama,1,22262399.0,1.455,Good,Low,2010
+88,The Wild River 5,2020-05-11,2020,Comedy|Romance,Zara Novak,France,French,155.0,33050809.0,722046539.0,7.9,333937,Comedy,2,688995730.0,20.8466,Excellent,Medium,2020
+89,The Golden Orchard 2,2005-08-09,2005,Horror,Noah Kim,South Korea,Korean,90.0,7705430.0,46098755.0,8.0,104570,Horror,1,38393325.0,4.9826,Excellent,Low,2000
+90,The Silent Monsoon,2018-04-15,2018,Comedy|Romance,Unknown,USA,English,99.0,36229695.0,55994792.0,6.2,56058,Comedy,2,19765097.0,0.5455,Average,Medium,2010
+91,The Wild Harbour 7,2022-06-20,2022,Comedy|Adventure,Ines Ali,Australia,English,90.0,11119149.0,146779810.0,8.1,386277,Comedy,2,135660661.0,12.2006,Excellent,Low,2020
+92,The Radiant Voyage,2019-09-23,2019,Drama|Thriller,Ananya Garcia,India,Hindi,78.0,98537396.0,547479722.0,8.0,334516,Drama,2,448942326.0,4.5561,Excellent,High,2010
+94,The Crystal Fortress,2009-12-21,2009,Action|Adventure,Lena Dubois,Japan,Japanese,118.0,80841203.0,89644271.0,6.4,136551,Action,2,8803068.0,0.1089,Average,High,2000
+95,The Frozen Fortress,2012-12-18,2012,Horror|Thriller,Lena Park,UK,English,111.0,16752853.0,429073386.0,6.8,156955,Horror,2,412320533.0,24.612,Good,Low,2010
+96,The Paper Fortress 6,2006-08-08,2006,Adventure|Romance,Noah Novak,USA,English,98.0,63953736.0,1161502073.0,6.1,23955,Adventure,2,1097548337.0,17.1616,Average,High,2000
+97,The Velvet River,2023-09-16,2023,Thriller|Drama,Maya Dubois,France,French,139.0,44814779.0,206922587.0,6.6,198427,Thriller,2,162107808.0,3.6173,Good,Medium,2020
+98,The Frozen Horizon 8,2013-04-09,2013,Animation|Comedy,Noah Singh,USA,English,144.0,68761413.0,3401073504.0,7.0,139524,Animation,2,3332312091.0,48.4619,Good,High,2010
+99,The Lonely Archive 5,2001-01-07,2001,Crime|Action,Noah Kim,Australia,English,84.0,7077421.0,,6.9,110644,Crime,2,,,Good,Low,2000
+100,The Radiant River,2022-12-16,2022,Comedy|Crime,Felix Tanaka,USA,English,107.0,61156421.0,88316688.0,5.7,49895,Comedy,2,27160267.0,0.4441,Average,High,2020
+101,The Scarlet Empire,2007-11-11,2007,Animation|Thriller,Mateo Nair,France,French,128.0,90005069.0,169292947.0,7.8,251941,Animation,2,79287878.0,0.8809,Excellent,High,2000
+102,The Radiant Fortress 7,2005-12-05,2005,Animation,Aarav Tanaka,USA,English,,207710368.0,1583455061.0,7.2,103517,Animation,1,1375744693.0,6.6234,Good,High,2000
+103,The Burning Empire,2021-03-04,2021,Thriller,Sofia Patel,UK,English,85.0,38054714.0,64685279.0,6.6,63425,Thriller,1,26630565.0,0.6998,Good,Medium,2020
+104,The Gentle Horizon 7,2008-08-02,2008,Horror|Romance,Aarav Brown,USA,English,151.0,3914844.0,15461647.0,5.5,12500,Horror,2,11546803.0,2.9495,Average,Low,2000
+105,The Midnight Horizon,2007-06-01,2007,Comedy,Noah Patel,USA,English,96.0,34268190.0,74121449.0,7.6,186266,Comedy,1,39853259.0,1.163,Excellent,Medium,2000
+106,The Frozen Garden 5,2018-10-25,2018,Horror,Omar Singh,USA,English,79.0,6948783.0,21937434.0,6.3,20191,Horror,1,14988651.0,2.157,Average,Low,2010
+107,The Iron Fortress,2011-11-05,2011,Sci-Fi,Omar Singh,Japan,Japanese,127.0,,442085286.0,8.0,131265,Sci-Fi,1,,,Excellent,,2010
+108,The Lonely Archive,2003-05-14,2003,Animation|Romance,Omar Garcia,USA,English,115.0,81095563.0,110768395.0,8.2,200142,Animation,2,29672832.0,0.3659,Excellent,High,2000
+109,The Crystal River,2005-11-16,2005,Horror|Crime,Noah Weber,USA,English,121.0,,27808671.0,5.2,9839,Horror,2,,,Poor,,2000
+110,The Velvet Harbour,2010-03-13,2010,Thriller|Drama,Felix Rossi,UK,English,87.0,23737520.0,33069309.0,6.1,89788,Thriller,2,9331789.0,0.3931,Average,Medium,2010
+111,The Radiant Orchard,2010-07-22,2010,Horror|Romance,Clara Patel,USA,English,111.0,,12255502.0,6.5,100487,Horror,2,,,Good,,2010
+112,The Paper Circuit,2022-09-20,2022,Horror|Sci-Fi,Liam Kim,France,French,91.0,14575773.0,64666868.0,7.5,252594,Horror,2,50091095.0,3.4366,Excellent,Low,2020
+113,The Burning Mirror,2001-08-12,2001,Thriller,Omar Weber,India,Hindi,107.0,20656404.0,76274807.0,7.7,162030,Thriller,1,55618403.0,2.6926,Excellent,Medium,2000
+114,The Wild Horizon 2,2015-05-02,2015,Adventure|Animation,Sofia Sharma,USA,English,136.0,66676469.0,249978420.0,7.2,202044,Adventure,2,183301951.0,2.7491,Good,High,2010
+115,The Paper Horizon 4,2010-04-09,2010,Sci-Fi|Romance,Liam Kim,France,French,93.0,,105381056.0,6.4,115413,Sci-Fi,2,,,Average,,2010
+116,The Crystal Mirror,2006-12-26,2006,Romance|Sci-Fi,Zara Garcia,South Korea,Korean,93.0,25627071.0,15676584.0,5.8,61184,Romance,2,-9950487.0,-0.3883,Average,Medium,2000
+117,The Distant Signal 3,2005-09-06,2005,Drama,Clara Rossi,Australia,English,121.0,17408208.0,79840237.0,6.9,36028,Drama,1,62432029.0,3.5864,Good,Low,2000
+118,The Distant Fortress,2011-10-01,2011,Action,Ines Rossi,USA,English,93.0,56369398.0,155444312.0,6.1,15310,Action,1,99074914.0,1.7576,Average,Medium,2010
+119,The Wild Compass,2003-06-28,2003,Thriller|Sci-Fi,Liam Weber,UK,English,121.0,14480846.0,88241466.0,8.1,227016,Thriller,2,73760620.0,5.0937,Excellent,Low,2000
+120,The Midnight River 7,2022-12-10,2022,Thriller,Zara Muller,USA,English,119.0,,60991933.0,6.9,224725,Thriller,1,,,Good,,2020
+121,The Shadow Signal 8,2001-05-21,2001,Crime,Lena Park,India,Hindi,72.0,52464378.0,409178711.0,6.7,65104,Crime,1,356714333.0,6.7992,Good,Medium,2000
+122,The Golden Frontier,2008-07-27,2008,Drama,Noah Nair,USA,English,104.0,40480823.0,,7.5,79421,Drama,1,,,Excellent,Medium,2000
+123,The Hidden Orchard,2010-06-22,2010,Action|Sci-Fi|Comedy,Priya Novak,USA,English,101.0,95240300.0,613937036.0,6.3,59899,Action,3,518696736.0,5.4462,Average,High,2010
+124,The Golden Signal 9,2002-02-24,2002,Animation,Sofia Kim,USA,English,121.0,67782266.0,,7.2,63495,Animation,1,,,Good,High,2000
+125,The Velvet Voyage,2024-10-22,2024,Animation,Ravi Tanaka,Germany,German,103.0,31625422.0,102009948.0,7.0,46338,Animation,1,70384526.0,2.2256,Good,Medium,2020
+126,The Midnight Voyage,2018-11-10,2018,Horror|Romance,Noah Tanaka,France,French,126.0,6558561.0,40482516.0,6.9,172068,Horror,2,33923955.0,5.1725,Good,Low,2010
+127,The Velvet Empire,2007-08-25,2007,Romance|Comedy,Liam Sharma,France,French,102.0,22075679.0,254080983.0,9.2,266319,Romance,2,232005304.0,10.5095,Excellent,Medium,2000
+128,The Silent Circuit 2,2012-11-03,2012,Sci-Fi|Thriller,Zara Costa,France,French,90.0,86972326.0,158546649.0,6.3,105747,Sci-Fi,2,71574323.0,0.823,Average,High,2010
+129,The Paper Empire 8,2003-05-24,2003,Romance|Animation,Sofia Sharma,USA,English,104.0,21874481.0,253384836.0,7.7,87414,Romance,2,231510355.0,10.5836,Excellent,Medium,2000
+130,The Scarlet Circuit,2008-01-08,2008,Thriller,Maya Nair,USA,English,101.0,36299103.0,239979260.0,7.1,82973,Thriller,1,203680157.0,5.6112,Good,Medium,2000
+131,The Hidden Mirror,2001-11-02,2001,Sci-Fi,Priya Ali,USA,English,160.0,107924334.0,,7.0,123865,Sci-Fi,1,,,Good,High,2000
+132,The Crimson Frontier 9,2009-04-24,2009,Crime|Thriller,Ines Patel,Australia,English,76.0,27701797.0,51410115.0,7.4,23950,Crime,2,23708318.0,0.8558,Good,Medium,2000
+133,The Scarlet Harbour 7,2020-02-02,2020,Action|Romance,Ines Costa,Japan,Japanese,128.0,351926254.0,370405544.0,7.4,215050,Action,2,18479290.0,0.0525,Good,High,2020
+134,The Golden Orchard 4,2020-04-05,2020,Horror|Action,Sofia Patel,USA,English,79.0,7928844.0,49534408.0,6.4,34116,Horror,2,41605564.0,5.2474,Average,Low,2020
+135,The Lonely Fortress 3,2017-06-05,2017,Drama,Liam Ali,USA,English,120.0,16889319.0,199931269.0,7.7,297877,Drama,1,183041950.0,10.8377,Excellent,Low,2010
+136,The Iron Mirror 8,2014-05-27,2014,Sci-Fi,Liam Sharma,India,Hindi,114.0,82883818.0,193103572.0,7.1,219619,Sci-Fi,1,110219754.0,1.3298,Good,High,2010
+137,The Electric Fortress,2002-03-02,2002,Drama|Sci-Fi|Romance,Ines Rossi,USA,English,118.0,33543294.0,67376488.0,8.6,163324,Drama,3,33833194.0,1.0086,Excellent,Medium,2000
+138,The Crystal Compass 6,2012-05-06,2012,Animation|Thriller,Aarav Singh,USA,English,87.0,34687196.0,255776536.0,7.2,140215,Animation,2,221089340.0,6.3738,Good,Medium,2010
+139,The Silent Circuit 9,2016-03-08,2016,Drama,Felix Dubois,South Korea,Korean,72.0,28331176.0,163221125.0,8.1,326965,Drama,1,134889949.0,4.7612,Excellent,Medium,2010
+140,The Silent Archive,2018-10-07,2018,Animation,Kenji Singh,USA,English,112.0,87791716.0,233510622.0,7.0,174371,Animation,1,145718906.0,1.6598,Good,High,2010
+141,The Distant Empire 4,2024-11-16,2024,Adventure,Felix Brown,Australia,English,104.0,,79297132.0,7.7,263192,Adventure,1,,,Excellent,,2020
+142,The Crystal Summit,2007-10-02,2007,Thriller,Priya Singh,Japan,Japanese,113.0,51184462.0,289075906.0,6.8,150651,Thriller,1,237891444.0,4.6477,Good,Medium,2000
+143,The Gentle River,2003-01-02,2003,Romance|Adventure,Omar Weber,USA,English,96.0,,12801042.0,7.4,145531,Romance,2,,,Good,,2000
+144,The Broken Melody,2012-02-11,2012,Drama,Priya Park,Australia,English,84.0,17951100.0,81723412.0,6.5,38759,Drama,1,63772312.0,3.5526,Good,Low,2010
+145,The Golden Labyrinth,2002-12-18,2002,Drama,Mateo Rossi,USA,English,107.0,18175322.0,17683355.0,7.8,80557,Drama,1,-491967.0,-0.0271,Excellent,Low,2000
+146,The Crystal Compass 7,2000-09-13,2000,Horror|Sci-Fi,Priya Dubois,USA,English,96.0,6989128.0,21593021.0,6.4,93624,Horror,2,14603893.0,2.0895,Average,Low,2000
+147,The Hidden Signal 7,2017-08-10,2017,Horror,Liam Park,Germany,German,91.0,16441360.0,91973129.0,6.4,146024,Horror,1,75531769.0,4.594,Average,Low,2010
+148,The Crimson Horizon,2016-02-03,2016,Thriller,Omar Park,Germany,German,110.0,,123867876.0,7.7,182439,Thriller,1,,,Excellent,,2010
+149,The Iron Horizon,2000-03-09,2000,Thriller,Omar Patel,UK,English,100.0,,19533656.0,5.8,45434,Thriller,1,,,Average,,2000
+150,The Frozen Empire,2010-12-15,2010,Comedy|Sci-Fi,Felix Muller,USA,English,137.0,53505008.0,220398611.0,6.3,99540,Comedy,2,166893603.0,3.1192,Average,Medium,2010
+151,The Gentle Garden 5,2013-01-06,2013,Romance,Unknown,Germany,German,127.0,40013472.0,114532279.0,7.1,184781,Romance,1,74518807.0,1.8623,Good,Medium,2010
+152,The Paper Empire,2011-06-12,2011,Comedy|Sci-Fi,Priya Muller,India,Hindi,116.0,38755348.0,169880924.0,7.3,176491,Comedy,2,131125576.0,3.3834,Good,Medium,2010
+153,The Golden Lantern 2,2005-08-05,2005,Thriller,Priya Sharma,France,French,142.0,23036277.0,85173051.0,7.1,54016,Thriller,1,62136774.0,2.6973,Good,Medium,2000
+154,The Gentle Lantern,2022-06-18,2022,Crime|Romance,Zara Rossi,Australia,English,137.0,37633473.0,84561965.0,6.8,158602,Crime,2,46928492.0,1.247,Good,Medium,2020
+155,The Radiant Garden 6,2020-11-16,2020,Drama,Zara Muller,Japan,Japanese,72.0,17971680.0,75843266.0,7.5,275458,Drama,1,57871586.0,3.2202,Excellent,Low,2020
+156,The Frozen Frontier,2018-11-18,2018,Thriller,Priya Rossi,USA,English,92.0,86768989.0,564015101.0,6.2,27291,Thriller,1,477246112.0,5.5002,Average,High,2010
+157,The Hidden Circuit,2017-08-28,2017,Animation,Sofia Nair,India,Hindi,155.0,109623447.0,205925032.0,7.7,45942,Animation,1,96301585.0,0.8785,Excellent,High,2010
+158,The Wild Orchard,2002-10-15,2002,Romance,Kenji Singh,USA,English,118.0,31972948.0,139942034.0,6.6,109931,Romance,1,107969086.0,3.3769,Good,Medium,2000
+159,The Broken Garden,2020-07-16,2020,Animation|Action|Horror,Omar Sharma,UK,English,106.0,21754894.0,133130223.0,7.0,31461,Animation,3,111375329.0,5.1196,Good,Medium,2020
+160,The Electric Archive,2010-05-10,2010,Sci-Fi|Action,Ravi Singh,South Korea,Korean,121.0,,92823943.0,6.8,82759,Sci-Fi,2,,,Good,,2010
+161,The Hidden Monsoon,2015-10-02,2015,Drama,Maya Kim,Japan,Japanese,136.0,7516623.0,44980570.0,8.3,256864,Drama,1,37463947.0,4.9841,Excellent,Low,2010
+162,The Silent Empire,2013-12-05,2013,Romance|Thriller,Lena Kim,India,Hindi,109.0,25382456.0,58951725.0,6.7,96544,Romance,2,33569269.0,1.3225,Good,Medium,2010
+163,The Gentle Signal 3,2015-10-22,2015,Comedy,Clara Patel,USA,English,135.0,26225447.0,11215107.0,7.1,213656,Comedy,1,-15010340.0,-0.5724,Good,Medium,2010
+164,The Midnight Circuit,2014-05-24,2014,Crime|Action|Comedy,Liam Dubois,Australia,English,116.0,,82094014.0,6.7,152483,Crime,3,,,Good,,2010
+165,The Broken Signal,2014-06-20,2014,Crime,Aarav Patel,India,Hindi,103.0,34808663.0,105216953.0,7.5,142154,Crime,1,70408290.0,2.0227,Excellent,Medium,2010
+166,The Radiant Signal,2014-07-05,2014,Action|Horror|Crime,Maya Sharma,France,French,102.0,53888538.0,221023370.0,6.5,108789,Action,3,167134832.0,3.1015,Good,Medium,2010
+167,The Broken Horizon,2015-02-28,2015,Animation|Sci-Fi,Clara Weber,India,Hindi,110.0,66036309.0,29111580.0,6.3,57418,Animation,2,-36924729.0,-0.5592,Average,High,2010
+168,The Radiant Harbour 8,2001-08-11,2001,Sci-Fi,Clara Dubois,South Korea,Korean,99.0,348347206.0,896820796.0,5.9,56401,Sci-Fi,1,548473590.0,1.5745,Average,High,2000
+169,The Midnight Signal,2007-04-07,2007,Action|Drama,Sofia Park,USA,English,96.0,,1133277638.0,7.4,62877,Action,2,,,Good,,2000
+170,The Electric Monsoon 8,2001-09-25,2001,Thriller|Romance,Unknown,India,Hindi,111.0,39706011.0,243522297.0,6.9,105894,Thriller,2,203816286.0,5.1331,Good,Medium,2000
+171,The Hidden Signal,2019-06-23,2019,Thriller,Noah Tanaka,France,French,128.0,107270130.0,1018010318.0,7.4,81676,Thriller,1,910740188.0,8.4902,Good,High,2010
+172,The Velvet Archive,2004-09-10,2004,Animation,Lena Sharma,Japan,Japanese,132.0,59315080.0,309099029.0,6.8,84788,Animation,1,249783949.0,4.2111,Good,Medium,2000
+173,The Silent Frontier 2,2006-11-24,2006,Crime,Ines Park,USA,English,83.0,23804617.0,12662294.0,7.8,77876,Crime,1,-11142323.0,-0.4681,Excellent,Medium,2000
+174,The Frozen Melody,2021-04-25,2021,Drama|Crime,Noah Rossi,Japan,Japanese,142.0,48710176.0,215794202.0,7.5,155048,Drama,2,167084026.0,3.4302,Excellent,Medium,2020
+175,The Golden Mirror,2023-01-25,2023,Sci-Fi|Action,Zara Nair,USA,English,103.0,122927430.0,28236555.0,6.4,152267,Sci-Fi,2,-94690875.0,-0.7703,Average,High,2020
+176,The Crystal Archive 7,2016-05-07,2016,Comedy,Clara Sharma,USA,English,106.0,50756351.0,25800336.0,5.7,19958,Comedy,1,-24956015.0,-0.4917,Average,Medium,2010
+177,The Burning Fortress 5,2001-11-07,2001,Drama|Adventure,Felix Garcia,USA,English,90.0,19449538.0,29849375.0,8.6,282110,Drama,2,10399837.0,0.5347,Excellent,Low,2000
+178,The Broken Labyrinth,2020-02-03,2020,Adventure|Crime,Maya Brown,USA,English,103.0,94639551.0,390797506.0,5.6,83452,Adventure,2,296157955.0,3.1293,Average,High,2020
+179,The Crystal Garden,2007-12-28,2007,Crime|Sci-Fi,Liam Dubois,India,Hindi,87.0,30724987.0,133728483.0,6.6,135481,Crime,2,103003496.0,3.3524,Good,Medium,2000
+180,The Midnight Lantern,2009-12-21,2009,Thriller|Romance,Ananya Sharma,USA,English,72.0,22223069.0,,6.8,99420,Thriller,2,,,Good,Medium,2000
+181,The Crystal Voyage 2,2018-04-20,2018,Thriller|Sci-Fi,Mateo Tanaka,USA,English,100.0,17107178.0,42903861.0,7.4,57707,Thriller,2,25796683.0,1.5079,Good,Low,2010
+182,The Golden Lantern,2008-11-10,2008,Adventure|Sci-Fi,Kenji Dubois,USA,English,129.0,55186213.0,106101670.0,7.0,148396,Adventure,2,50915457.0,0.9226,Good,Medium,2000
+183,The Scarlet Mirror 5,2007-03-18,2007,Horror|Drama,Noah Muller,South Korea,Korean,138.0,9322831.0,10790599.0,5.6,58467,Horror,2,1467768.0,0.1574,Average,Low,2000
+184,The Golden Garden,2016-07-08,2016,Action,Zara Patel,USA,English,115.0,118014802.0,1278965472.0,7.2,128755,Action,1,1160950670.0,9.8373,Good,High,2010
+185,The Shadow Harbour,2019-08-08,2019,Animation,Liam Muller,USA,English,94.0,37448233.0,21880694.0,5.8,50600,Animation,1,-15567539.0,-0.4157,Average,Medium,2010
+186,The Crimson Kingdom,2011-11-13,2011,Horror,Ananya Garcia,USA,English,106.0,5407437.0,22398263.0,4.4,13918,Horror,1,16990826.0,3.1421,Poor,Low,2010
+187,The Frozen River,2011-02-22,2011,Drama,Ines Costa,Japan,Japanese,122.0,26479205.0,49724615.0,7.6,218729,Drama,1,23245410.0,0.8779,Excellent,Medium,2010
+188,The Midnight Compass,2015-03-09,2015,Comedy,Priya Park,USA,English,133.0,30077572.0,43269728.0,7.3,158901,Comedy,1,13192156.0,0.4386,Good,Medium,2010
+189,The Wild Harbour,2023-10-22,2023,Crime,Mateo Brown,Japan,Japanese,113.0,50517296.0,116789104.0,6.5,146907,Crime,1,66271808.0,1.3119,Good,Medium,2020
+190,The Golden River,2004-02-03,2004,Adventure|Thriller,Clara Patel,UK,English,119.0,85513485.0,139158668.0,7.1,158301,Adventure,2,53645183.0,0.6273,Good,High,2000
+191,The Scarlet Horizon,2001-02-10,2001,Sci-Fi|Romance,Lena Muller,USA,English,74.0,62507235.0,,6.9,38645,Sci-Fi,2,,,Good,High,2000
+192,The Silent Orchard,2016-04-14,2016,Action|Crime,Clara Brown,France,French,138.0,58416390.0,181941520.0,7.3,110287,Action,2,123525130.0,2.1146,Good,Medium,2010
+193,The Frozen Voyage,2021-03-13,2021,Adventure,Aarav Garcia,France,French,133.0,,337486618.0,7.1,215274,Adventure,1,,,Good,,2020
+194,The Golden Circuit 3,2019-09-10,2019,Action,Noah Novak,Australia,English,167.0,60516571.0,36367774.0,6.1,114030,Action,1,-24148797.0,-0.399,Average,High,2010
+195,The Shadow Horizon,2019-09-10,2019,Animation,Ananya Dubois,Germany,German,131.0,47606601.0,60897077.0,6.4,162307,Animation,1,13290476.0,0.2792,Average,Medium,2010
+196,The Iron River,2006-04-25,2006,Romance,Felix Weber,India,Hindi,117.0,11127778.0,,7.0,120736,Romance,1,,,Good,Low,2000
+197,The Iron Garden,2007-09-06,2007,Comedy,Clara Singh,USA,English,95.0,21742586.0,,6.3,50485,Comedy,1,,,Average,Medium,2000
+198,The Wild Circuit 5,2015-11-16,2015,Comedy|Crime,Aarav Novak,France,French,142.0,22760251.0,44951574.0,6.5,142937,Comedy,2,22191323.0,0.975,Good,Medium,2010
+200,The Shadow Fortress 2,2000-04-14,2000,Comedy|Adventure,Ananya Dubois,UK,English,107.0,33184375.0,85598044.0,5.9,65924,Comedy,2,52413669.0,1.5795,Average,Medium,2000
+201,The Iron Fortress 4,2018-07-16,2018,Comedy,Kenji Singh,USA,English,100.0,76233044.0,1159591383.0,6.8,172011,Comedy,1,1083358339.0,14.2111,Good,High,2010
+202,The Velvet Circuit,2018-01-14,2018,Action|Comedy|Horror,Sofia Dubois,USA,English,118.0,76916916.0,138805160.0,5.9,104486,Action,3,61888244.0,0.8046,Average,High,2010
+203,The Gentle Kingdom,2020-03-21,2020,Sci-Fi|Crime,Felix Costa,USA,English,72.0,161070538.0,451760275.0,6.8,148484,Sci-Fi,2,290689737.0,1.8047,Good,High,2020
+204,The Wild Frontier,2002-03-24,2002,Adventure|Crime,Ines Muller,South Korea,Korean,98.0,148535545.0,512037594.0,6.2,94636,Adventure,2,363502049.0,2.4472,Average,High,2000
+205,The Golden Kingdom 3,2003-03-05,2003,Adventure,Priya Sharma,UK,English,137.0,26299893.0,109445818.0,8.6,40852,Adventure,1,83145925.0,3.1615,Excellent,Medium,2000
+206,The Burning Monsoon,2014-06-16,2014,Sci-Fi,Ines Garcia,India,Hindi,121.0,114473178.0,718697022.0,5.6,45758,Sci-Fi,1,604223844.0,5.2783,Average,High,2010
+207,The Burning Melody 6,2000-05-20,2000,Action,Ines Sharma,Japan,Japanese,104.0,36810040.0,83346178.0,5.3,29104,Action,1,46536138.0,1.2642,Poor,Medium,2000
+208,The Electric Melody,2013-11-24,2013,Horror|Romance,Mateo Costa,USA,English,93.0,7667597.0,63228997.0,5.3,18001,Horror,2,55561400.0,7.2463,Poor,Low,2010
+209,The Gentle Compass 2,2004-06-15,2004,Action|Animation,Maya Singh,UK,English,113.0,52194244.0,86916572.0,6.5,21503,Action,2,34722328.0,0.6653,Good,Medium,2000
+210,The Hidden Empire 8,2002-08-24,2002,Sci-Fi,Sofia Tanaka,USA,English,95.0,132831879.0,901387513.0,7.1,83703,Sci-Fi,1,768555634.0,5.7859,Good,High,2000
+211,The Velvet Monsoon 2,2023-03-26,2023,Sci-Fi,Mateo Kim,USA,English,83.0,,409550391.0,8.3,203029,Sci-Fi,1,,,Excellent,,2020
+212,The Paper Harbour,2018-09-26,2018,Romance,Sofia Patel,USA,English,112.0,30372552.0,84311930.0,5.4,44947,Romance,1,53939378.0,1.7759,Poor,Medium,2010
+213,The Distant Labyrinth,2024-12-16,2024,Drama,Noah Brown,USA,English,121.0,8134346.0,,7.0,153698,Drama,1,,,Good,Low,2020
+214,The Distant Fortress 4,2002-02-22,2002,Sci-Fi|Crime,Omar Tanaka,USA,English,86.0,95315646.0,,7.2,95139,Sci-Fi,2,,,Good,High,2000
+215,The Radiant Labyrinth 6,2010-10-21,2010,Horror,Omar Nair,USA,English,102.0,10640905.0,,6.2,71704,Horror,1,,,Average,Low,2010
+216,The Radiant Garden,2020-04-18,2020,Action|Romance,Omar Tanaka,USA,English,72.0,111453065.0,171836512.0,6.4,48636,Action,2,60383447.0,0.5418,Average,High,2020
+217,The Scarlet Signal,2018-06-11,2018,Drama,Felix Dubois,India,Hindi,85.0,20876443.0,62502248.0,7.6,142501,Drama,1,41625805.0,1.9939,Excellent,Medium,2010
+218,The Wild Labyrinth 6,2011-10-05,2011,Romance|Horror|Action,Sofia Novak,India,Hindi,154.0,13592183.0,52922682.0,7.0,100912,Romance,3,39330499.0,2.8936,Good,Low,2010
+219,The Hidden Voyage 5,2007-02-20,2007,Crime|Romance,Unknown,France,French,121.0,36578296.0,116798379.0,7.8,191068,Crime,2,80220083.0,2.1931,Excellent,Medium,2000
+220,The Wild Frontier 2,2024-09-19,2024,Drama|Romance,Kenji Singh,USA,English,110.0,10177866.0,49862278.0,7.2,157550,Drama,2,39684412.0,3.8991,Good,Low,2020
+221,The Paper Voyage 8,2014-09-14,2014,Thriller|Horror,Kenji Patel,USA,English,118.0,26293788.0,92762157.0,7.0,114680,Thriller,2,66468369.0,2.5279,Good,Medium,2010
+222,The Electric Compass,2018-04-11,2018,Comedy,Ananya Sharma,USA,English,135.0,36851898.0,56291185.0,6.4,132586,Comedy,1,19439287.0,0.5275,Average,Medium,2010
+223,The Lonely Summit 2,2007-06-23,2007,Comedy,Sofia Rossi,USA,English,95.0,40884473.0,157638420.0,6.5,67056,Comedy,1,116753947.0,2.8557,Good,Medium,2000
+224,The Silent Monsoon 5,2006-12-20,2006,Sci-Fi,Mateo Novak,USA,English,138.0,86379291.0,445403475.0,7.8,130665,Sci-Fi,1,359024184.0,4.1564,Excellent,High,2000
+225,The Silent Garden,2008-09-15,2008,Drama|Romance,Aarav Novak,USA,English,110.0,,6256050.0,7.7,80740,Drama,2,,,Excellent,,2000
+226,The Shadow Lantern 8,2023-03-03,2023,Animation|Horror,Omar Ali,USA,English,118.0,196739112.0,2028040957.0,8.0,189580,Animation,2,1831301845.0,9.3083,Excellent,High,2020
+227,The Wild Voyage,2009-07-25,2009,Thriller|Sci-Fi,Kenji Brown,Germany,German,98.0,54498696.0,35712017.0,6.6,57517,Thriller,2,-18786679.0,-0.3447,Good,Medium,2000
+228,The Crystal Labyrinth,2003-10-20,2003,Animation|Comedy,Mateo Ali,Japan,Japanese,129.0,62159496.0,8275081.0,5.5,40831,Animation,2,-53884415.0,-0.8669,Average,High,2000
+229,The Gentle Compass,2011-02-06,2011,Animation,Ravi Nair,Japan,Japanese,119.0,49411286.0,176509546.0,8.8,299184,Animation,1,127098260.0,2.5723,Excellent,Medium,2010
+230,The Lonely River,2024-02-15,2024,Action,Ravi Novak,USA,English,101.0,132576749.0,581542150.0,7.6,308716,Action,1,448965401.0,3.3865,Excellent,High,2020
+231,The Paper Horizon,2023-10-02,2023,Action,Kenji Weber,UK,English,133.0,101902918.0,72089303.0,6.4,153918,Action,1,-29813615.0,-0.2926,Average,High,2020
+232,The Crystal Voyage,2010-06-03,2010,Romance|Sci-Fi,Omar Brown,UK,English,116.0,,29502028.0,6.1,50216,Romance,2,,,Average,,2010
+233,The Distant Orchard,2004-10-25,2004,Animation,Mateo Sharma,USA,English,147.0,,52652013.0,6.9,78282,Animation,1,,,Good,,2000
+234,The Radiant Labyrinth,2019-03-05,2019,Romance|Sci-Fi,Maya Dubois,USA,English,113.0,17475801.0,28737050.0,8.5,58228,Romance,2,11261249.0,0.6444,Excellent,Low,2010
+235,The Crimson Orchard,2009-01-03,2009,Drama|Romance,Zara Singh,USA,English,84.0,10053412.0,283630908.0,7.0,79074,Drama,2,273577496.0,27.2124,Good,Low,2000
+236,The Frozen Garden,2017-12-10,2017,Adventure|Comedy,Lena Singh,India,Hindi,119.0,182477252.0,647726097.0,6.4,54396,Adventure,2,465248845.0,2.5496,Average,High,2010
+237,The Wild Summit,2004-07-14,2004,Thriller,Maya Singh,South Korea,Korean,139.0,45319098.0,182749122.0,7.3,78094,Thriller,1,137430024.0,3.0325,Good,Medium,2000
+239,The Hidden Compass 9,2017-10-13,2017,Drama,Priya Kim,USA,English,86.0,23843699.0,43898916.0,6.8,181462,Drama,1,20055217.0,0.8411,Good,Medium,2010
+240,The Iron Melody 5,2011-09-05,2011,Romance,Noah Singh,South Korea,Korean,116.0,19283248.0,32082965.0,6.5,143130,Romance,1,12799717.0,0.6638,Good,Low,2010
+241,The Shadow Lantern,2004-10-28,2004,Adventure,Liam Singh,France,French,87.0,106432029.0,359061706.0,6.8,74615,Adventure,1,252629677.0,2.3736,Good,High,2000
+242,The Crimson Signal,2021-02-01,2021,Crime|Drama,Sofia Tanaka,USA,English,138.0,26319673.0,217215723.0,6.9,134199,Crime,2,190896050.0,7.253,Good,Medium,2020
+243,The Crystal Monsoon 6,2018-10-19,2018,Comedy|Drama,Ravi Dubois,USA,English,130.0,25738989.0,,7.2,94814,Comedy,2,,,Good,Medium,2010
+244,The Wild Voyage 9,2003-08-01,2003,Romance|Sci-Fi,Liam Nair,USA,English,122.0,30305081.0,164794837.0,6.3,22347,Romance,2,134489756.0,4.4379,Average,Medium,2000
+245,The Radiant Fortress,2009-09-06,2009,Drama,Clara Park,India,Hindi,80.0,33377355.0,84326680.0,6.4,21691,Drama,1,50949325.0,1.5265,Average,Medium,2000
+246,The Electric Orchard,2013-09-04,2013,Thriller,Ravi Brown,UK,English,135.0,15988206.0,78956457.0,8.5,149040,Thriller,1,62968251.0,3.9384,Excellent,Low,2010
+247,The Gentle Frontier 2,2002-04-07,2002,Comedy,Felix Rossi,India,Hindi,112.0,99242446.0,135012915.0,7.0,93200,Comedy,1,35770469.0,0.3604,Good,High,2000
+248,The Velvet Melody,2011-07-13,2011,Adventure,Lena Tanaka,Japan,Japanese,105.0,,316830821.0,7.1,142781,Adventure,1,,,Good,,2010
+249,The Radiant Voyage 8,2011-12-20,2011,Horror|Animation,Lena Brown,UK,English,137.0,16958756.0,6200882.0,3.6,2374,Horror,2,-10757874.0,-0.6344,Poor,Low,2010
+250,The Scarlet Labyrinth,2012-10-16,2012,Drama|Romance,Ananya Kim,Australia,English,137.0,37456850.0,82666735.0,7.4,150646,Drama,2,45209885.0,1.207,Good,Medium,2010
+251,The Golden Voyage,2016-06-18,2016,Crime|Adventure,Aarav Nair,India,Hindi,83.0,17238026.0,75265284.0,6.4,83458,Crime,2,58027258.0,3.3662,Average,Low,2010
+252,The Scarlet Archive,2009-09-03,2009,Crime|Drama,Mateo Muller,USA,English,114.0,36727176.0,284514193.0,6.6,33066,Crime,2,247787017.0,6.7467,Good,Medium,2000
+253,The Iron Circuit,2000-01-11,2000,Adventure,Liam Patel,India,Hindi,121.0,174831468.0,987238096.0,6.5,71696,Adventure,1,812406628.0,4.6468,Good,High,2000
+254,The Scarlet Frontier 9,2023-07-22,2023,Animation|Horror|Drama,Omar Nair,India,Hindi,131.0,129951213.0,225373333.0,7.8,124474,Animation,3,95422120.0,0.7343,Excellent,High,2020
+255,The Shadow Melody 9,2012-11-24,2012,Drama,Ines Tanaka,USA,English,96.0,8396270.0,18317233.0,7.8,163731,Drama,1,9920963.0,1.1816,Excellent,Low,2010
+256,The Broken Monsoon,2021-04-20,2021,Action|Animation,Sofia Kim,Germany,German,140.0,93484993.0,292239101.0,5.8,21114,Action,2,198754108.0,2.1261,Average,High,2020
+257,The Wild Mirror,2022-02-09,2022,Animation|Sci-Fi,Maya Park,USA,English,110.0,39175017.0,457141958.0,8.9,240530,Animation,2,417966941.0,10.6692,Excellent,Medium,2020
+258,The Crimson Circuit,2008-08-23,2008,Animation|Sci-Fi,Mateo Kim,USA,English,103.0,45252922.0,209592109.0,7.2,25810,Animation,2,164339187.0,3.6316,Good,Medium,2000
+259,The Golden Orchard,2024-07-13,2024,Romance|Sci-Fi,Liam Ali,UK,English,72.0,27946485.0,79262785.0,6.1,16355,Romance,2,51316300.0,1.8362,Average,Medium,2020
+260,The Golden Archive,2010-12-12,2010,Adventure,Clara Garcia,USA,English,92.0,68571198.0,,4.8,35010,Adventure,1,,,Poor,High,2010
+261,The Lonely Kingdom 5,2000-07-04,2000,Thriller|Horror|Crime,Noah Weber,Japan,Japanese,72.0,,44020365.0,7.6,183218,Thriller,3,,,Excellent,,2000
+262,The Paper Garden 4,2015-02-04,2015,Action,Clara Ali,India,Hindi,117.0,48405441.0,352550256.0,7.3,39009,Action,1,304144815.0,6.2833,Good,Medium,2010
+263,The Electric Melody 8,2010-09-06,2010,Adventure,Ravi Ali,France,French,101.0,367978270.0,689091434.0,6.3,118944,Adventure,1,321113164.0,0.8726,Average,High,2010
+264,The Crimson Voyage 8,2024-04-05,2024,Animation|Sci-Fi|Action,Mateo Weber,France,French,74.0,64296822.0,133041985.0,6.4,86765,Animation,3,68745163.0,1.0692,Average,High,2020
+265,The Broken Summit,2019-08-25,2019,Animation,Unknown,UK,English,106.0,61426674.0,751939405.0,6.9,32719,Animation,1,690512731.0,11.2413,Good,High,2010
+266,The Radiant Compass 2,2001-02-08,2001,Drama|Romance,Ravi Singh,UK,English,114.0,59760212.0,4206210.0,6.9,68119,Drama,2,-55554002.0,-0.9296,Good,Medium,2000
+267,The Distant River,2010-07-12,2010,Comedy|Romance,Kenji Weber,UK,English,116.0,26947093.0,125628119.0,5.5,57798,Comedy,2,98681026.0,3.662,Average,Medium,2010
+268,The Burning Circuit 4,2001-03-19,2001,Thriller|Animation,Ines Garcia,Australia,English,96.0,30403688.0,68580896.0,6.8,64487,Thriller,2,38177208.0,1.2557,Good,Medium,2000
+269,The Shadow Compass,2006-10-01,2006,Thriller,Lena Novak,Australia,English,100.0,13534933.0,40401182.0,7.2,26499,Thriller,1,26866249.0,1.985,Good,Low,2000
+270,The Radiant Horizon 8,2015-08-22,2015,Adventure,Zara Brown,USA,English,72.0,104690281.0,192531986.0,6.7,132730,Adventure,1,87841705.0,0.8391,Good,High,2010
+271,The Wild Orchard 9,2014-10-18,2014,Animation,Noah Garcia,USA,English,118.0,141529044.0,297060625.0,6.2,90447,Animation,1,155531581.0,1.0989,Average,High,2010
+272,The Distant Empire,2021-06-08,2021,Drama,Sofia Nair,USA,English,122.0,15969620.0,45457229.0,6.9,182260,Drama,1,29487609.0,1.8465,Good,Low,2020
+273,The Paper Monsoon,2008-11-23,2008,Sci-Fi,Liam Tanaka,India,Hindi,114.0,45258403.0,212878927.0,6.0,90424,Sci-Fi,1,167620524.0,3.7036,Average,Medium,2000
+274,The Lonely Garden 4,2009-08-12,2009,Adventure|Drama,Lena Weber,Australia,English,164.0,57199691.0,83867071.0,7.5,180514,Adventure,2,26667380.0,0.4662,Excellent,Medium,2000
+275,The Silent Lantern 2,2007-03-26,2007,Sci-Fi,Unknown,USA,English,138.0,57238360.0,915579292.0,6.5,108555,Sci-Fi,1,858340932.0,14.9959,Good,Medium,2000
+276,The Paper Compass,2009-06-19,2009,Action|Drama,Kenji Weber,USA,English,104.0,102664864.0,,8.2,105882,Action,2,,,Excellent,High,2000
+277,The Broken Kingdom,2001-05-16,2001,Drama,Zara Patel,France,French,109.0,1753029.0,17206160.0,6.9,114574,Drama,1,15453131.0,8.8151,Good,Low,2000
+278,The Radiant Empire 3,2009-09-13,2009,Action|Crime,Noah Nair,USA,English,162.0,107693928.0,401512063.0,6.9,70343,Action,2,293818135.0,2.7283,Good,High,2000
+279,The Gentle Horizon,2021-05-06,2021,Drama|Romance,Lena Costa,South Korea,Korean,160.0,19413652.0,69211485.0,5.9,29178,Drama,2,49797833.0,2.5651,Average,Low,2020
+280,The Wild Summit 5,2009-03-07,2009,Romance,Priya Park,India,Hindi,113.0,21353298.0,48904488.0,7.9,101772,Romance,1,27551190.0,1.2903,Excellent,Medium,2000
+281,The Radiant Empire,2009-03-16,2009,Thriller|Sci-Fi,Ines Sharma,USA,English,127.0,8339768.0,17812109.0,7.2,42957,Thriller,2,9472341.0,1.1358,Good,Low,2000
+282,The Iron Compass,2002-05-06,2002,Thriller,Maya Patel,India,Hindi,93.0,57437821.0,202768115.0,6.1,36455,Thriller,1,145330294.0,2.5302,Average,Medium,2000
+283,The Hidden Archive 6,2011-03-18,2011,Horror,Felix Singh,India,Hindi,105.0,5152660.0,6199044.0,5.8,80337,Horror,1,1046384.0,0.2031,Average,Low,2010
+284,The Burning Voyage 6,2011-09-23,2011,Romance|Animation,Sofia Costa,India,Hindi,155.0,11367441.0,80619577.0,7.4,121612,Romance,2,69252136.0,6.0921,Good,Low,2010
+285,The Golden Signal,2000-05-05,2000,Romance|Drama,Noah Patel,France,French,128.0,37909423.0,61700733.0,7.0,144415,Romance,2,23791310.0,0.6276,Good,Medium,2000
+286,The Scarlet Signal 9,2024-11-12,2024,Horror|Adventure|Action,Aarav Garcia,USA,English,117.0,8396382.0,10568982.0,6.7,51059,Horror,3,2172600.0,0.2588,Good,Low,2020
+287,The Iron Orchard 4,2016-02-06,2016,Thriller|Adventure|Action,Ananya Park,France,French,108.0,44433966.0,134254622.0,7.3,123408,Thriller,3,89820656.0,2.0214,Good,Medium,2010
+288,The Shadow River,2024-12-10,2024,Drama|Adventure,Ravi Ali,UK,English,146.0,24301845.0,22174231.0,7.0,153283,Drama,2,-2127614.0,-0.0875,Good,Medium,2020
+289,The Velvet Melody 3,2015-03-03,2015,Drama|Sci-Fi,Ananya Tanaka,Japan,Japanese,102.0,17308978.0,30035739.0,7.1,92269,Drama,2,12726761.0,0.7353,Good,Low,2010
+291,The Crimson Garden,2000-08-17,2000,Animation|Horror,Mateo Singh,France,French,128.0,81369296.0,2309899078.0,8.7,238698,Animation,2,2228529782.0,27.3878,Excellent,High,2000
+292,The Crystal Labyrinth 2,2013-02-19,2013,Adventure|Horror,Clara Nair,USA,English,140.0,89454201.0,174668234.0,7.5,135159,Adventure,2,85214033.0,0.9526,Excellent,High,2010
+293,The Broken Horizon 6,2015-02-14,2015,Thriller,Ananya Dubois,USA,English,123.0,31903022.0,29904895.0,8.4,182182,Thriller,1,-1998127.0,-0.0626,Excellent,Medium,2010
+294,The Crimson River 6,2018-01-23,2018,Adventure|Drama,Clara Sharma,UK,English,110.0,60535441.0,310128892.0,6.7,191695,Adventure,2,249593451.0,4.1231,Good,High,2010
+295,The Frozen Orchard,2018-08-21,2018,Adventure,Liam Tanaka,UK,English,111.0,136333420.0,217085093.0,5.5,31094,Adventure,1,80751673.0,0.5923,Average,High,2010
+296,The Crimson Lantern,2012-02-21,2012,Comedy,Zara Rossi,USA,English,102.0,58747652.0,201311493.0,5.9,52989,Comedy,1,142563841.0,2.4267,Average,Medium,2010
+297,The Crystal Monsoon 8,2008-08-09,2008,Thriller,Lena Novak,South Korea,Korean,92.0,55944675.0,65840589.0,6.1,61997,Thriller,1,9895914.0,0.1769,Average,Medium,2000
+298,The Burning Fortress 4,2023-03-07,2023,Crime,Aarav Ali,USA,English,129.0,106392411.0,77266703.0,7.0,210616,Crime,1,-29125708.0,-0.2738,Good,High,2020
+299,The Velvet Fortress,2013-07-12,2013,Horror|Animation,Liam Park,USA,English,102.0,16820698.0,94413551.0,4.8,41411,Horror,2,77592853.0,4.6129,Poor,Low,2010
+300,The Hidden River 3,2016-07-07,2016,Thriller,Unknown,USA,English,93.0,28448348.0,109398161.0,7.1,58747,Thriller,1,80949813.0,2.8455,Good,Medium,2010
+301,The Burning Signal 8,2015-12-26,2015,Comedy,Ines Muller,Australia,English,72.0,73705675.0,524021075.0,6.2,80660,Comedy,1,450315400.0,6.1096,Average,High,2010
+302,The Midnight Labyrinth,2014-06-26,2014,Horror|Romance,Lena Novak,UK,English,97.0,21209385.0,15856136.0,7.3,85241,Horror,2,-5353249.0,-0.2524,Good,Medium,2010
+303,The Golden Compass,2013-01-21,2013,Drama,Priya Weber,USA,English,135.0,33678178.0,,6.6,136559,Drama,1,,,Good,Medium,2010
+304,The Hidden Harbour,2020-08-16,2020,Crime|Adventure,Kenji Muller,Australia,English,80.0,14713574.0,13871883.0,7.2,68933,Crime,2,-841691.0,-0.0572,Good,Low,2020
+305,The Wild Monsoon,2006-03-02,2006,Adventure|Comedy,Omar Costa,USA,English,110.0,38119482.0,49951458.0,6.7,96877,Adventure,2,11831976.0,0.3104,Good,Medium,2000
+306,The Hidden Garden,2005-05-24,2005,Thriller|Sci-Fi,Clara Park,Japan,Japanese,102.0,81072141.0,334887877.0,6.6,29600,Thriller,2,253815736.0,3.1307,Good,High,2000
+307,The Electric Summit 6,2023-12-13,2023,Comedy|Romance,Noah Park,Germany,German,141.0,22006920.0,87935864.0,6.5,144644,Comedy,2,65928944.0,2.9958,Good,Medium,2020
+308,The Gentle Circuit 2,2001-07-22,2001,Drama,Ananya Patel,USA,English,77.0,12091646.0,,6.6,115083,Drama,1,,,Good,Low,2000
+309,The Iron Mirror,2010-07-10,2010,Romance|Drama,Mateo Muller,USA,English,168.0,16630328.0,34356173.0,5.8,52725,Romance,2,17725845.0,1.0659,Average,Low,2010
+310,The Scarlet Mirror 9,2024-02-16,2024,Animation,Maya Weber,UK,English,118.0,124971019.0,260502288.0,7.5,138472,Animation,1,135531269.0,1.0845,Excellent,High,2020
+311,The Crystal Compass,2003-01-17,2003,Animation|Adventure,Priya Costa,Australia,English,72.0,17012537.0,,7.4,177884,Animation,2,,,Good,Low,2000
+312,The Distant Harbour 3,2012-01-11,2012,Drama,Maya Weber,India,Hindi,132.0,33113141.0,,8.7,160572,Drama,1,,,Excellent,Medium,2010
+313,The Wild Voyage 2,2020-04-06,2020,Crime|Action,Omar Park,USA,English,121.0,44512855.0,33816074.0,7.6,115369,Crime,2,-10696781.0,-0.2403,Excellent,Medium,2020
+314,The Hidden Signal 8,2023-02-25,2023,Crime,Lena Dubois,India,Hindi,122.0,,83445610.0,6.7,143418,Crime,1,,,Good,,2020
+315,The Scarlet Melody 7,2014-03-22,2014,Comedy,Zara Ali,USA,English,104.0,93570795.0,277057372.0,6.3,81342,Comedy,1,183486577.0,1.9609,Average,High,2010
+316,The Velvet Orchard 3,2001-03-27,2001,Sci-Fi|Horror,Omar Novak,UK,English,92.0,74935610.0,195358024.0,7.3,30175,Sci-Fi,2,120422414.0,1.607,Good,High,2000
+317,The Lonely Fortress,2008-12-13,2008,Drama,Clara Rossi,UK,English,82.0,13140071.0,6158252.0,7.3,137025,Drama,1,-6981819.0,-0.5313,Good,Low,2000
+318,The Gentle Archive,2022-05-25,2022,Horror|Animation,Ravi Patel,USA,English,86.0,19859031.0,48285319.0,5.3,42244,Horror,2,28426288.0,1.4314,Poor,Low,2020
+319,The Silent Signal 4,2023-05-02,2023,Romance,Clara Park,India,Hindi,139.0,56614934.0,872772764.0,7.0,138944,Romance,1,816157830.0,14.4159,Good,Medium,2020
+320,The Distant Labyrinth 8,2015-11-11,2015,Adventure,Ravi Patel,USA,English,114.0,55705199.0,130186930.0,7.6,255028,Adventure,1,74481731.0,1.3371,Excellent,Medium,2010
+321,The Burning Compass,2005-06-22,2005,Thriller|Adventure,Priya Brown,Germany,German,105.0,20519996.0,3793621.0,6.5,108171,Thriller,2,-16726375.0,-0.8151,Good,Medium,2000
+322,The Shadow Empire,2010-11-04,2010,Horror|Comedy,Maya Weber,UK,English,129.0,6837697.0,15819544.0,5.6,65017,Horror,2,8981847.0,1.3136,Average,Low,2010
+323,The Gentle Signal,2001-04-15,2001,Sci-Fi|Adventure,Lena Sharma,USA,English,110.0,56967578.0,34978699.0,5.6,20485,Sci-Fi,2,-21988879.0,-0.386,Average,Medium,2000
+324,The Radiant Monsoon 4,2002-08-28,2002,Crime|Romance,Ananya Sharma,USA,English,88.0,38383215.0,19600128.0,7.1,81187,Crime,2,-18783087.0,-0.4894,Good,Medium,2000
+325,The Silent Horizon,2002-12-24,2002,Drama|Animation,Felix Dubois,Germany,German,106.0,16384366.0,19903027.0,7.7,23003,Drama,2,3518661.0,0.2148,Excellent,Low,2000
+326,The Hidden Frontier,2006-03-17,2006,Sci-Fi,Zara Tanaka,Japan,Japanese,82.0,83956182.0,102806826.0,7.5,39531,Sci-Fi,1,18850644.0,0.2245,Excellent,High,2000
+327,The Broken Harbour 6,2007-08-11,2007,Crime,Ines Ali,Japan,Japanese,117.0,22676302.0,81556523.0,6.9,71480,Crime,1,58880221.0,2.5966,Good,Medium,2000
+328,The Velvet Orchard,2022-10-18,2022,Horror,Omar Muller,India,Hindi,93.0,7559063.0,,6.4,109940,Horror,1,,,Average,Low,2020
+329,The Scarlet Fortress,2015-12-06,2015,Horror,Ananya Kim,UK,English,136.0,2613500.0,19671417.0,6.9,132543,Horror,1,17057917.0,6.5268,Good,Low,2010
+330,The Scarlet Signal 6,2001-05-07,2001,Sci-Fi|Drama,Priya Nair,USA,English,114.0,70757628.0,517721725.0,7.5,18886,Sci-Fi,2,446964097.0,6.3168,Excellent,High,2000
+331,The Crystal Archive 2,2013-12-11,2013,Romance,Liam Costa,UK,English,89.0,17323560.0,35563023.0,5.6,38096,Romance,1,18239463.0,1.0529,Average,Low,2010
+332,The Frozen Monsoon,2021-10-18,2021,Romance,Maya Tanaka,USA,English,94.0,84788163.0,101942906.0,5.3,64775,Romance,1,17154743.0,0.2023,Poor,High,2020
+333,The Shadow Harbour 4,2000-06-13,2000,Crime,Mateo Garcia,South Korea,Korean,98.0,21738930.0,19004384.0,6.4,21455,Crime,1,-2734546.0,-0.1258,Average,Medium,2000
+334,The Midnight Labyrinth 4,2005-09-13,2005,Crime,Sofia Muller,UK,English,121.0,,11825611.0,7.0,25770,Crime,1,,,Good,,2000
+335,The Lonely Labyrinth,2015-09-07,2015,Action|Crime,Unknown,South Korea,Korean,80.0,88612664.0,94370097.0,6.7,108406,Action,2,5757433.0,0.065,Good,High,2010
+336,The Broken River,2013-11-07,2013,Sci-Fi|Romance,Zara Novak,Australia,English,130.0,124684076.0,403890448.0,8.8,105834,Sci-Fi,2,279206372.0,2.2393,Excellent,High,2010
+337,The Crystal Orchard 3,2012-10-11,2012,Adventure,Aarav Patel,USA,English,72.0,49225209.0,86674984.0,7.5,171400,Adventure,1,37449775.0,0.7608,Excellent,Medium,2010
+338,The Silent Summit,2000-10-12,2000,Animation|Sci-Fi,Omar Brown,South Korea,Korean,104.0,85490622.0,714469826.0,7.2,135629,Animation,2,628979204.0,7.3573,Good,High,2000
+339,The Silent Signal,2006-06-02,2006,Romance|Action,Mateo Nair,Australia,English,149.0,34851963.0,235992736.0,7.3,179331,Romance,2,201140773.0,5.7713,Good,Medium,2000
+340,The Gentle Kingdom 8,2003-10-28,2003,Crime,Ines Muller,USA,English,98.0,37150332.0,10430743.0,5.9,23028,Crime,1,-26719589.0,-0.7192,Average,Medium,2000
+341,The Silent Labyrinth,2021-01-13,2021,Sci-Fi|Horror,Noah Singh,UK,English,116.0,,94788426.0,6.2,27416,Sci-Fi,2,,,Average,,2020
+342,The Paper Melody,2007-06-17,2007,Comedy|Drama|Adventure,Ines Garcia,South Korea,Korean,117.0,12246702.0,28077353.0,8.0,221598,Comedy,3,15830651.0,1.2926,Excellent,Low,2000
+343,The Gentle Fortress,2020-07-13,2020,Romance|Action,Sofia Costa,USA,English,90.0,,18887203.0,7.7,102978,Romance,2,,,Excellent,,2020
+344,The Gentle Summit 8,2014-10-05,2014,Horror,Mateo Dubois,USA,English,124.0,19409272.0,8498876.0,5.7,47382,Horror,1,-10910396.0,-0.5621,Average,Low,2010
+345,The Gentle Fortress 4,2001-01-17,2001,Action|Romance,Kenji Novak,USA,English,98.0,85855689.0,94086710.0,5.7,20986,Action,2,8231021.0,0.0959,Average,High,2000
+346,The Electric Kingdom,2006-01-16,2006,Adventure|Sci-Fi,Ines Sharma,Japan,Japanese,104.0,55789641.0,226499429.0,8.0,185489,Adventure,2,170709788.0,3.0599,Excellent,Medium,2000
+347,The Paper Fortress,2007-05-15,2007,Romance,Noah Dubois,USA,English,125.0,8581481.0,5871988.0,6.9,22957,Romance,1,-2709493.0,-0.3157,Good,Low,2000
+348,The Silent Kingdom 4,2007-04-10,2007,Crime,Ravi Ali,USA,English,117.0,35695718.0,199066352.0,8.7,157161,Crime,1,163370634.0,4.5768,Excellent,Medium,2000
+349,The Gentle Melody,2002-01-21,2002,Adventure|Comedy,Mateo Patel,USA,English,133.0,47402359.0,63780928.0,6.1,79445,Adventure,2,16378569.0,0.3455,Average,Medium,2000
+350,The Wild Compass 3,2015-10-13,2015,Thriller|Sci-Fi,Maya Tanaka,UK,English,143.0,,106341172.0,7.4,77035,Thriller,2,,,Good,,2010
+351,The Frozen Kingdom 8,2018-07-15,2018,Animation,Ravi Costa,India,Hindi,124.0,94881575.0,301850128.0,8.2,181983,Animation,1,206968553.0,2.1813,Excellent,High,2010
+352,The Radiant Monsoon 2,2005-11-28,2005,Romance|Adventure,Mateo Tanaka,South Korea,Korean,72.0,,28542600.0,7.1,131917,Romance,2,,,Good,,2000
+353,The Hidden Labyrinth,2000-07-08,2000,Crime|Horror,Ines Tanaka,USA,English,96.0,25045625.0,55175073.0,6.0,43048,Crime,2,30129448.0,1.203,Average,Medium,2000
+354,The Shadow Orchard,2024-06-05,2024,Romance,Kenji Rossi,India,Hindi,146.0,34950823.0,140677194.0,7.3,278329,Romance,1,105726371.0,3.025,Good,Medium,2020
+355,The Silent Compass,2011-10-19,2011,Drama|Romance,Omar Park,India,Hindi,107.0,12888155.0,74810121.0,6.6,44382,Drama,2,61921966.0,4.8046,Good,Low,2010
+356,The Electric Compass 9,2020-08-02,2020,Crime|Adventure,Ananya Sharma,India,Hindi,157.0,43903794.0,120214391.0,7.7,83996,Crime,2,76310597.0,1.7381,Excellent,Medium,2020
+358,The Hidden Fortress 8,2019-10-27,2019,Comedy,Unknown,USA,English,95.0,78758362.0,157158061.0,5.3,24476,Comedy,1,78399699.0,0.9954,Poor,High,2010
+359,The Broken Orchard 2,2007-09-02,2007,Animation|Thriller,Ravi Sharma,USA,English,114.0,106185056.0,,4.7,5620,Animation,2,,,Poor,High,2000
+360,The Lonely Frontier 8,2006-03-16,2006,Horror|Crime,Mateo Brown,Australia,English,86.0,,20877337.0,6.0,24509,Horror,2,,,Average,,2000
+361,The Silent Summit 6,2003-11-26,2003,Sci-Fi,Sofia Park,USA,English,143.0,56521912.0,661758640.0,7.6,150360,Sci-Fi,1,605236728.0,10.708,Excellent,Medium,2000
+362,The Lonely Empire,2001-04-04,2001,Horror,Priya Brown,France,French,124.0,7602985.0,84310170.0,6.7,18228,Horror,1,76707185.0,10.0891,Good,Low,2000
+363,The Shadow Signal,2010-04-15,2010,Sci-Fi,Ines Garcia,USA,English,119.0,217678490.0,127626625.0,6.4,98528,Sci-Fi,1,-90051865.0,-0.4137,Average,High,2010
+364,The Golden Kingdom,2024-07-22,2024,Thriller,Kenji Singh,India,Hindi,98.0,135444856.0,346952263.0,7.8,95182,Thriller,1,211507407.0,1.5616,Excellent,High,2020
+365,The Distant Compass 2,2019-04-20,2019,Thriller|Sci-Fi,Liam Novak,Japan,Japanese,110.0,19949964.0,291812632.0,7.4,64181,Thriller,2,271862668.0,13.6272,Good,Low,2010
+366,The Radiant Lantern 8,2006-01-08,2006,Action|Sci-Fi,Felix Singh,USA,English,82.0,54376856.0,469165832.0,5.7,25210,Action,2,414788976.0,7.628,Average,Medium,2000
+367,The Paper River,2012-04-08,2012,Sci-Fi|Romance,Liam Costa,South Korea,Korean,109.0,38595817.0,,7.3,172579,Sci-Fi,2,,,Good,Medium,2010
+368,The Velvet Mirror,2007-03-27,2007,Horror|Comedy,Clara Sharma,UK,English,128.0,,19468267.0,5.5,53380,Horror,2,,,Average,,2000
+369,The Scarlet Garden,2009-04-05,2009,Thriller,Noah Sharma,Japan,Japanese,128.0,20260594.0,68938884.0,6.6,16555,Thriller,1,48678290.0,2.4026,Good,Medium,2000
+370,The Shadow Archive,2013-05-25,2013,Horror,Ananya Nair,UK,English,100.0,10411500.0,22394346.0,5.3,44214,Horror,1,11982846.0,1.1509,Poor,Low,2010
+371,The Scarlet River 2,2011-10-03,2011,Action,Noah Costa,USA,English,96.0,46449174.0,372358490.0,6.3,33927,Action,1,325909316.0,7.0165,Average,Medium,2010
+372,The Shadow Labyrinth,2012-01-06,2012,Thriller|Horror,Clara Sharma,France,French,73.0,13623722.0,31200224.0,7.3,42779,Thriller,2,17576502.0,1.2901,Good,Low,2010
+373,The Velvet Melody 7,2005-07-15,2005,Animation|Comedy,Sofia Brown,Australia,English,126.0,27573619.0,672188625.0,7.5,37067,Animation,2,644615006.0,23.378,Excellent,Medium,2000
+374,The Golden Frontier 3,2010-05-16,2010,Action,Clara Singh,Australia,English,125.0,92614473.0,385182199.0,7.9,186734,Action,1,292567726.0,3.159,Excellent,High,2010
+375,The Distant Archive,2010-12-27,2010,Drama,Kenji Sharma,France,French,119.0,27834768.0,69291106.0,8.0,196108,Drama,1,41456338.0,1.4894,Excellent,Medium,2010
+376,The Paper Archive,2021-02-12,2021,Romance,Lena Nair,Japan,Japanese,78.0,43530783.0,118527388.0,5.5,98094,Romance,1,74996605.0,1.7228,Average,Medium,2020
+377,The Midnight Frontier 5,2022-09-08,2022,Animation,Ines Tanaka,UK,English,117.0,285653392.0,978860804.0,8.4,114329,Animation,1,693207412.0,2.4267,Excellent,High,2020
+378,The Silent Mirror,2010-12-11,2010,Horror,Ines Garcia,USA,English,105.0,6177493.0,8917858.0,6.3,91433,Horror,1,2740365.0,0.4436,Average,Low,2010
+379,The Crystal Melody,2007-12-01,2007,Crime|Adventure,Zara Novak,USA,English,160.0,21417037.0,80899749.0,7.9,166028,Crime,2,59482712.0,2.7774,Excellent,Medium,2000
+380,The Electric Frontier,2010-11-15,2010,Drama,Kenji Rossi,USA,English,106.0,5994831.0,4348127.0,7.0,43529,Drama,1,-1646704.0,-0.2747,Good,Low,2010
+381,The Crimson Summit 3,2008-04-23,2008,Thriller,Maya Brown,Japan,Japanese,155.0,35174304.0,20541326.0,5.1,43299,Thriller,1,-14632978.0,-0.416,Poor,Medium,2000
+382,The Frozen Lantern,2021-04-23,2021,Animation,Omar Kim,France,French,109.0,52428838.0,215254660.0,8.8,113213,Animation,1,162825822.0,3.1057,Excellent,Medium,2020
+383,The Radiant Lantern,2006-01-04,2006,Comedy,Felix Costa,UK,English,103.0,,44152268.0,6.7,147250,Comedy,1,,,Good,,2000
+384,The Frozen River 5,2012-02-04,2012,Romance|Animation,Liam Kim,USA,English,81.0,12027491.0,,7.1,111668,Romance,2,,,Good,Low,2010
+385,The Shadow River 9,2008-10-18,2008,Adventure,Sofia Tanaka,UK,English,123.0,85264263.0,332270113.0,5.9,92161,Adventure,1,247005850.0,2.8969,Average,High,2000
+386,The Broken Harbour,2010-11-01,2010,Adventure|Crime,Ines Rossi,USA,English,102.0,49570223.0,,6.9,25927,Adventure,2,,,Good,Medium,2010
+387,The Lonely Voyage,2022-04-05,2022,Drama,Noah Dubois,USA,English,121.0,16750959.0,81819777.0,7.4,105453,Drama,1,65068818.0,3.8845,Good,Low,2020
+388,The Gentle Melody 6,2008-11-23,2008,Horror,Noah Dubois,USA,English,72.0,4153849.0,6747737.0,5.1,30569,Horror,1,2593888.0,0.6245,Poor,Low,2000
+389,The Shadow Summit 4,2010-02-13,2010,Horror|Comedy|Adventure,Ines Park,USA,English,122.0,11565544.0,54814126.0,5.4,64305,Horror,3,43248582.0,3.7394,Poor,Low,2010
+390,The Wild Lantern,2019-08-19,2019,Adventure,Kenji Muller,South Korea,Korean,141.0,232393455.0,2689727835.0,6.1,15463,Adventure,1,2457334380.0,10.574,Average,High,2010
+391,The Shadow Voyage,2004-06-26,2004,Horror,Ravi Rossi,UK,English,139.0,34768478.0,144211795.0,5.0,14068,Horror,1,109443317.0,3.1478,Poor,Medium,2000
+392,The Distant Garden,2002-09-22,2002,Comedy,Sofia Park,UK,English,72.0,32487224.0,113787319.0,8.0,27347,Comedy,1,81300095.0,2.5025,Excellent,Medium,2000
+393,The Shadow River 7,2004-05-16,2004,Sci-Fi|Action,Zara Muller,USA,English,143.0,72660504.0,164052795.0,8.4,87624,Sci-Fi,2,91392291.0,1.2578,Excellent,High,2000
+394,The Wild Frontier 6,2020-09-17,2020,Sci-Fi|Romance,Kenji Costa,USA,English,124.0,103752483.0,188894612.0,7.6,67598,Sci-Fi,2,85142129.0,0.8206,Excellent,High,2020
+395,The Radiant Harbour 6,2007-12-07,2007,Romance|Crime,Sofia Tanaka,USA,English,177.0,45414395.0,,6.4,45387,Romance,2,,,Average,Medium,2000
+396,The Distant Empire 5,2015-07-05,2015,Crime|Sci-Fi,Sofia Kim,South Korea,Korean,145.0,118442559.0,828563696.0,6.4,130310,Crime,2,710121137.0,5.9955,Average,High,2010
+397,The Hidden Voyage 2,2024-03-08,2024,Comedy|Horror,Mateo Kim,Japan,Japanese,114.0,42471204.0,46041709.0,5.8,112530,Comedy,2,3570505.0,0.0841,Average,Medium,2020
+398,The Paper Melody 3,2022-01-20,2022,Sci-Fi,Noah Garcia,USA,English,120.0,328383889.0,,7.3,248064,Sci-Fi,1,,,Good,High,2020
+399,The Paper River 9,2001-04-10,2001,Sci-Fi|Action,Clara Muller,Japan,Japanese,130.0,60333398.0,15933340.0,6.5,103083,Sci-Fi,2,-44400058.0,-0.7359,Good,High,2000
+400,The Midnight Melody 9,2011-04-21,2011,Drama|Adventure,Mateo Tanaka,India,Hindi,127.0,51005027.0,740140309.0,7.8,181023,Drama,2,689135282.0,13.5111,Excellent,Medium,2010
+401,The Golden Signal 3,2001-03-02,2001,Thriller,Kenji Tanaka,India,Hindi,115.0,50358800.0,88015818.0,6.4,52272,Thriller,1,37657018.0,0.7478,Average,Medium,2000
+402,The Iron Labyrinth,2011-05-02,2011,Romance,Maya Tanaka,Australia,English,103.0,16241833.0,39092729.0,4.6,24913,Romance,1,22850896.0,1.4069,Poor,Low,2010
+403,The Frozen Compass,2016-09-15,2016,Adventure|Thriller,Mateo Rossi,Germany,German,125.0,,354515600.0,6.8,175278,Adventure,2,,,Good,,2010
+404,The Broken River 5,2009-06-11,2009,Action,Liam Muller,India,Hindi,106.0,55433861.0,120319834.0,6.8,126255,Action,1,64885973.0,1.1705,Good,Medium,2000
+405,The Scarlet Summit 2,2020-11-09,2020,Action,Noah Weber,USA,English,106.0,,1631087167.0,8.1,114760,Action,1,,,Excellent,,2020
+406,The Iron Kingdom,2024-12-06,2024,Horror|Comedy,Zara Sharma,India,Hindi,115.0,,23815929.0,5.0,24905,Horror,2,,,Poor,,2020
+407,The Broken Frontier,2006-11-02,2006,Adventure|Romance,Kenji Ali,Japan,Japanese,72.0,33994552.0,71128452.0,6.7,115705,Adventure,2,37133900.0,1.0923,Good,Medium,2000
+408,The Iron Voyage,2019-05-21,2019,Action|Animation,Sofia Sharma,India,Hindi,104.0,108321957.0,223855521.0,6.8,180279,Action,2,115533564.0,1.0666,Good,High,2010
+409,The Midnight Labyrinth 8,2004-08-06,2004,Action|Romance,Sofia Ali,Germany,German,160.0,56544120.0,,6.2,19508,Action,2,,,Average,Medium,2000
+410,The Velvet Archive 7,2003-05-12,2003,Drama,Sofia Muller,USA,English,136.0,57382739.0,102018994.0,7.8,207093,Drama,1,44636255.0,0.7779,Excellent,Medium,2000
+411,The Burning Circuit,2022-06-05,2022,Adventure,Unknown,USA,English,124.0,67006026.0,76715083.0,5.5,39615,Adventure,1,9709057.0,0.1449,Average,High,2020
+412,The Radiant Melody,2013-07-03,2013,Thriller,Lena Ali,South Korea,Korean,134.0,101240286.0,308699275.0,6.8,138140,Thriller,1,207458989.0,2.0492,Good,High,2010
+413,The Paper Archive 2,2011-07-08,2011,Sci-Fi,Noah Ali,Australia,English,100.0,35360904.0,,7.1,30820,Sci-Fi,1,,,Good,Medium,2010
+414,The Scarlet Archive 3,2021-09-23,2021,Thriller|Animation|Horror,Zara Nair,USA,English,115.0,24772327.0,62973165.0,8.4,209704,Thriller,3,38200838.0,1.5421,Excellent,Medium,2020
+415,The Crimson Summit,2016-02-17,2016,Animation|Romance,Omar Patel,USA,English,72.0,222283833.0,1148766090.0,8.3,299531,Animation,2,926482257.0,4.168,Excellent,High,2010
+416,The Frozen Summit 8,2005-02-03,2005,Sci-Fi|Romance,Ananya Singh,USA,English,124.0,84983848.0,,6.3,14423,Sci-Fi,2,,,Average,High,2000
+417,The Velvet Kingdom,2020-04-11,2020,Action|Animation,Omar Dubois,USA,English,105.0,99720750.0,120422226.0,6.7,196741,Action,2,20701476.0,0.2076,Good,High,2020
+418,The Midnight Monsoon,2023-04-07,2023,Sci-Fi|Animation|Romance,Kenji Brown,Australia,English,115.0,,473890136.0,7.5,318670,Sci-Fi,3,,,Excellent,,2020
+419,The Distant Lantern,2013-03-25,2013,Action,Zara Garcia,South Korea,Korean,106.0,66298316.0,60155849.0,6.3,79098,Action,1,-6142467.0,-0.0926,Average,High,2010
+420,The Lonely Monsoon 6,2005-10-22,2005,Adventure|Horror,Kenji Weber,USA,English,90.0,36679520.0,189811343.0,9.0,163059,Adventure,2,153131823.0,4.1749,Excellent,Medium,2000
+421,The Gentle Monsoon,2021-02-10,2021,Horror,Omar Brown,USA,English,90.0,44265930.0,193624401.0,5.1,41876,Horror,1,149358471.0,3.3741,Poor,Medium,2020
+422,The Lonely Garden 9,2020-03-16,2020,Sci-Fi,Kenji Tanaka,USA,English,128.0,160553404.0,881283791.0,6.6,77463,Sci-Fi,1,720730387.0,4.489,Good,High,2020
+423,The Crimson Archive,2015-07-17,2015,Comedy|Action,Noah Muller,Japan,Japanese,105.0,45406245.0,55133192.0,6.3,38263,Comedy,2,9726947.0,0.2142,Average,Medium,2010
+424,The Velvet Mirror 8,2015-12-22,2015,Romance,Kenji Singh,USA,English,97.0,49271002.0,396073572.0,7.6,202979,Romance,1,346802570.0,7.0387,Excellent,Medium,2010
+425,The Distant Harbour 9,2004-02-02,2004,Romance,Noah Tanaka,Australia,English,111.0,41005251.0,21128108.0,6.6,64183,Romance,1,-19877143.0,-0.4847,Good,Medium,2000
+426,The Electric Archive 5,2021-06-12,2021,Thriller,Lena Singh,USA,English,150.0,33851864.0,35240489.0,6.2,32638,Thriller,1,1388625.0,0.041,Average,Medium,2020
+427,The Broken Fortress,2005-02-26,2005,Sci-Fi,Sofia Garcia,South Korea,Korean,90.0,38955383.0,62519118.0,6.7,96123,Sci-Fi,1,23563735.0,0.6049,Good,Medium,2000
+428,The Gentle Melody 3,2020-06-26,2020,Romance,Ravi Costa,Australia,English,149.0,73408435.0,222208166.0,7.0,225591,Romance,1,148799731.0,2.027,Good,High,2020
+429,The Frozen Harbour,2007-07-07,2007,Sci-Fi|Crime,Omar Novak,India,Hindi,92.0,206941449.0,272632423.0,7.0,142881,Sci-Fi,2,65690974.0,0.3174,Good,High,2000
+430,The Wild Melody 8,2023-05-27,2023,Animation|Horror,Priya Singh,India,Hindi,87.0,,890015825.0,7.7,100306,Animation,2,,,Excellent,,2020
+431,The Wild Voyage 3,2018-07-25,2018,Horror|Animation,Mateo Novak,Japan,Japanese,141.0,22429929.0,58450684.0,6.5,60585,Horror,2,36020755.0,1.6059,Good,Medium,2010
+432,The Wild Signal 3,2003-06-21,2003,Animation|Comedy|Thriller,Ravi Brown,USA,English,90.0,50928465.0,224111026.0,7.6,55984,Animation,3,173182561.0,3.4005,Excellent,Medium,2000
+433,The Gentle Empire 7,2011-04-01,2011,Romance,Felix Patel,USA,English,95.0,13648929.0,,5.9,30217,Romance,1,,,Average,Low,2010
+434,The Hidden Circuit 5,2002-12-09,2002,Drama,Omar Kim,South Korea,Korean,132.0,15294818.0,58523586.0,5.4,34799,Drama,1,43228768.0,2.8264,Poor,Low,2000
+435,The Wild Lantern 5,2023-02-15,2023,Romance|Sci-Fi,Priya Novak,India,Hindi,91.0,96108484.0,170430102.0,5.9,125808,Romance,2,74321618.0,0.7733,Average,High,2020
+436,The Iron Orchard,2019-12-01,2019,Sci-Fi|Action,Felix Tanaka,USA,English,127.0,199804073.0,95158351.0,7.2,137755,Sci-Fi,2,-104645722.0,-0.5237,Good,High,2010
+437,The Shadow Kingdom 6,2022-08-16,2022,Thriller,Maya Muller,USA,English,85.0,66644416.0,110487265.0,6.0,68139,Thriller,1,43842849.0,0.6579,Average,High,2020
+438,The Midnight Fortress 7,2018-09-02,2018,Horror|Action,Felix Sharma,Germany,German,108.0,34797644.0,31634231.0,7.9,55434,Horror,2,-3163413.0,-0.0909,Excellent,Medium,2010
+439,The Distant Compass,2012-03-03,2012,Crime,Noah Dubois,UK,English,108.0,18037200.0,,6.9,163823,Crime,1,,,Good,Low,2010
+440,The Crimson Signal 6,2002-11-16,2002,Crime|Romance,Mateo Singh,India,Hindi,114.0,20174501.0,14788498.0,6.7,102940,Crime,2,-5386003.0,-0.267,Good,Medium,2000
+441,The Radiant River 6,2022-09-17,2022,Adventure|Crime,Felix Rossi,India,Hindi,139.0,148053090.0,,8.9,400986,Adventure,2,,,Excellent,High,2020
+442,The Hidden Horizon 4,2007-03-15,2007,Drama|Sci-Fi,Sofia Kim,France,French,128.0,21294898.0,33447753.0,7.6,73073,Drama,2,12152855.0,0.5707,Excellent,Medium,2000
+443,The Lonely Mirror 9,2021-07-07,2021,Sci-Fi,Zara Tanaka,Japan,Japanese,111.0,102158377.0,51624140.0,6.0,63159,Sci-Fi,1,-50534237.0,-0.4947,Average,High,2020
+444,The Radiant Horizon,2021-02-08,2021,Action,Mateo Nair,USA,English,116.0,42210524.0,57120525.0,7.0,68384,Action,1,14910001.0,0.3532,Good,Medium,2020
+445,The Paper Mirror 3,2005-10-12,2005,Animation|Sci-Fi,Clara Sharma,South Korea,Korean,123.0,26753296.0,81037106.0,7.1,96722,Animation,2,54283810.0,2.0291,Good,Medium,2000
+446,The Paper Compass 2,2018-05-22,2018,Crime,Clara Muller,Australia,English,122.0,24668015.0,141872682.0,7.7,136217,Crime,1,117204667.0,4.7513,Excellent,Medium,2010
+447,The Silent Archive 7,2016-07-12,2016,Thriller,Noah Garcia,France,French,130.0,42124228.0,117568815.0,7.3,70775,Thriller,1,75444587.0,1.791,Good,Medium,2010
+448,The Frozen Signal,2020-05-07,2020,Sci-Fi,Maya Singh,Australia,English,145.0,325465098.0,2581645666.0,6.9,191809,Sci-Fi,1,2256180568.0,6.9322,Good,High,2020
+449,The Wild Archive 2,2015-11-27,2015,Animation,Aarav Novak,UK,English,150.0,111560507.0,51986888.0,7.0,71789,Animation,1,-59573619.0,-0.534,Good,High,2010
+450,The Shadow Labyrinth 3,2022-02-09,2022,Crime|Comedy,Zara Rossi,USA,English,122.0,77016423.0,113677103.0,9.0,145476,Crime,2,36660680.0,0.476,Excellent,High,2020
+451,The Hidden Kingdom 8,2017-09-22,2017,Comedy|Adventure,Ananya Weber,France,French,147.0,85048706.0,498903275.0,7.1,99426,Comedy,2,413854569.0,4.8661,Good,High,2010
+452,The Lonely Melody,2014-09-15,2014,Action|Romance,Maya Garcia,UK,English,79.0,90729539.0,350650120.0,5.3,10217,Action,2,259920581.0,2.8648,Poor,High,2010
+453,The Distant Empire 2,2022-03-20,2022,Comedy,Sofia Kim,USA,English,137.0,126459668.0,1328315019.0,7.2,87626,Comedy,1,1201855351.0,9.5039,Good,High,2020
+454,The Midnight Compass 9,2012-02-14,2012,Action,Kenji Sharma,France,French,154.0,75012342.0,111153304.0,6.8,47339,Action,1,36140962.0,0.4818,Good,High,2010
+455,The Crystal Kingdom,2009-08-04,2009,Crime,Omar Sharma,USA,English,133.0,33255492.0,33689054.0,6.1,69124,Crime,1,433562.0,0.013,Average,Medium,2000
+456,The Burning Voyage,2023-12-19,2023,Romance|Animation,Felix Weber,USA,English,140.0,47831858.0,91324124.0,5.9,101226,Romance,2,43492266.0,0.9093,Average,Medium,2020
+457,The Velvet Frontier 9,2012-07-03,2012,Romance,Unknown,India,Hindi,97.0,30255585.0,136955824.0,6.3,122086,Romance,1,106700239.0,3.5266,Average,Medium,2010
+458,The Broken River 3,2015-12-03,2015,Romance|Comedy,Ravi Dubois,USA,English,159.0,70985301.0,124522562.0,6.9,129453,Romance,2,53537261.0,0.7542,Good,High,2010
+459,The Silent Mirror 9,2012-04-03,2012,Animation,Aarav Kim,South Korea,Korean,118.0,52777636.0,130685716.0,6.8,50318,Animation,1,77908080.0,1.4762,Good,Medium,2010
+460,The Scarlet Orchard,2002-07-28,2002,Drama|Thriller,Liam Garcia,UK,English,115.0,43933339.0,16681819.0,6.5,25494,Drama,2,-27251520.0,-0.6203,Good,Medium,2000
+461,The Shadow Lantern 9,2007-09-10,2007,Action,Omar Novak,Australia,English,104.0,134723370.0,116078142.0,6.5,80763,Action,1,-18645228.0,-0.1384,Good,High,2000
+462,The Midnight Orchard,2008-10-20,2008,Action|Romance,Maya Dubois,USA,English,133.0,,678106637.0,7.3,205807,Action,2,,,Good,,2000
+463,The Scarlet Summit,2002-04-01,2002,Sci-Fi,Maya Sharma,Germany,German,112.0,115603727.0,253247426.0,6.4,87994,Sci-Fi,1,137643699.0,1.1907,Average,High,2000
+464,The Crimson Frontier,2022-09-19,2022,Animation|Romance,Maya Sharma,USA,English,128.0,354532575.0,,6.9,213988,Animation,2,,,Good,High,2020
+465,The Paper Empire 4,2014-08-23,2014,Animation|Horror,Ananya Ali,India,Hindi,140.0,,85270530.0,7.1,110465,Animation,2,,,Good,,2010
+466,The Gentle Compass 5,2004-08-27,2004,Sci-Fi|Thriller,Maya Muller,USA,English,159.0,41511373.0,393436124.0,8.5,107016,Sci-Fi,2,351924751.0,8.4778,Excellent,Medium,2000
+467,The Golden Empire 8,2015-05-26,2015,Action,Noah Sharma,Germany,German,118.0,42896651.0,61899518.0,7.3,100921,Action,1,19002867.0,0.443,Good,Medium,2010
+468,The Velvet Labyrinth,2018-04-25,2018,Thriller,Zara Singh,USA,English,111.0,106523032.0,758932952.0,7.4,173224,Thriller,1,652409920.0,6.1246,Good,High,2010
+469,The Crimson Summit 6,2021-08-02,2021,Crime,Ananya Nair,UK,English,103.0,45266096.0,81257491.0,6.4,120622,Crime,1,35991395.0,0.7951,Average,Medium,2020
+470,The Wild Garden 7,2002-09-28,2002,Romance|Crime,Ravi Singh,USA,English,151.0,16359819.0,64553088.0,7.5,26616,Romance,2,48193269.0,2.9458,Excellent,Low,2000
+471,The Iron Circuit 7,2017-11-14,2017,Action,Zara Patel,USA,English,110.0,34967393.0,68045120.0,6.0,15266,Action,1,33077727.0,0.946,Average,Medium,2010
+472,The Gentle Archive 8,2020-09-26,2020,Drama,Ananya Tanaka,Japan,Japanese,126.0,27512468.0,213847231.0,9.2,253052,Drama,1,186334763.0,6.7727,Excellent,Medium,2020
+473,The Wild Labyrinth,2017-04-26,2017,Adventure,Ananya Ali,USA,English,108.0,38909213.0,19804700.0,6.0,64491,Adventure,1,-19104513.0,-0.491,Average,Medium,2010
+474,The Midnight River,2013-09-08,2013,Drama|Thriller,Lena Patel,USA,English,97.0,81632500.0,155900905.0,6.6,105895,Drama,2,74268405.0,0.9098,Good,High,2010
+475,The Velvet Monsoon 3,2013-12-16,2013,Horror,Sofia Patel,Japan,Japanese,125.0,10184038.0,36056935.0,6.2,114508,Horror,1,25872897.0,2.5405,Average,Low,2010
+476,The Scarlet Harbour,2002-06-19,2002,Animation,Sofia Novak,South Korea,Korean,136.0,58094256.0,185971268.0,8.3,45108,Animation,1,127877012.0,2.2012,Excellent,Medium,2000
+477,The Lonely Melody 9,2022-12-19,2022,Animation,Unknown,USA,English,111.0,162196809.0,986728964.0,6.9,73790,Animation,1,824532155.0,5.0835,Good,High,2020
+478,The Radiant Monsoon 8,2009-04-06,2009,Drama|Animation,Zara Muller,UK,English,98.0,,44499788.0,7.8,270982,Drama,2,,,Excellent,,2000
+479,The Hidden Signal 4,2000-08-10,2000,Thriller,Sofia Kim,India,Hindi,113.0,39912584.0,604466860.0,8.4,131474,Thriller,1,564554276.0,14.1448,Excellent,Medium,2000
+480,The Scarlet Compass 4,2008-02-23,2008,Adventure,Felix Novak,France,French,117.0,127188816.0,353145944.0,7.3,105376,Adventure,1,225957128.0,1.7765,Good,High,2000
+481,The Shadow Monsoon 2,2020-09-28,2020,Action|Romance,Noah Sharma,USA,English,116.0,57331861.0,24953950.0,5.6,51267,Action,2,-32377911.0,-0.5647,Average,Medium,2020
+482,The Broken Empire,2008-07-20,2008,Thriller|Comedy,Unknown,South Korea,Korean,128.0,34049491.0,67835921.0,7.1,70301,Thriller,2,33786430.0,0.9923,Good,Medium,2000
+483,The Paper Signal,2024-08-20,2024,Crime|Sci-Fi,Lena Ali,South Korea,Korean,116.0,50074771.0,412384182.0,6.4,23238,Crime,2,362309411.0,7.2354,Average,Medium,2020
+484,The Iron Horizon 8,2001-01-10,2001,Sci-Fi,Ravi Costa,USA,English,119.0,61768112.0,387362200.0,6.2,28475,Sci-Fi,1,325594088.0,5.2712,Average,High,2000
+485,The Broken Labyrinth 3,2019-06-18,2019,Thriller|Sci-Fi|Action,Noah Brown,UK,English,72.0,59570908.0,352338096.0,6.3,134604,Thriller,3,292767188.0,4.9146,Average,Medium,2010
+486,The Frozen River 4,2011-05-24,2011,Drama|Thriller,Sofia Park,USA,English,113.0,10043372.0,18399954.0,6.8,122865,Drama,2,8356582.0,0.832,Good,Low,2010
+487,The Scarlet Harbour 4,2003-11-19,2003,Thriller,Clara Park,USA,English,135.0,39690119.0,47530583.0,6.3,40107,Thriller,1,7840464.0,0.1975,Average,Medium,2000
+488,The Crystal Horizon 2,2015-05-11,2015,Horror,Kenji Garcia,USA,English,109.0,17064744.0,112645957.0,5.8,20116,Horror,1,95581213.0,5.6011,Average,Low,2010
+489,The Radiant Orchard 4,2012-04-25,2012,Thriller,Clara Nair,USA,English,131.0,14301578.0,61542527.0,5.6,32826,Thriller,1,47240949.0,3.3032,Average,Low,2010
+490,The Golden Frontier 2,2005-05-04,2005,Sci-Fi,Lena Rossi,USA,English,146.0,37425332.0,,7.7,175867,Sci-Fi,1,,,Excellent,Medium,2000
+491,The Iron Horizon 7,2018-03-17,2018,Animation|Thriller,Unknown,Australia,English,114.0,61836930.0,103624599.0,6.8,81278,Animation,2,41787669.0,0.6758,Good,High,2010
+492,The Broken Voyage,2000-06-21,2000,Crime,Aarav Tanaka,Germany,German,129.0,12996461.0,51994729.0,8.1,80806,Crime,1,38998268.0,3.0007,Excellent,Low,2000
+493,The Electric Garden,2003-12-28,2003,Comedy|Drama,Clara Tanaka,Australia,English,94.0,12241182.0,68815873.0,6.0,22201,Comedy,2,56574691.0,4.6217,Average,Low,2000
+494,The Paper Kingdom 4,2004-07-23,2004,Animation|Adventure,Clara Dubois,USA,English,95.0,75948780.0,312967664.0,7.0,62553,Animation,2,237018884.0,3.1208,Good,High,2000
+495,The Shadow Monsoon,2019-07-21,2019,Comedy,Ananya Brown,India,Hindi,88.0,130544315.0,446558922.0,7.1,30089,Comedy,1,316014607.0,2.4207,Good,High,2010
+496,The Burning Melody 5,2012-11-16,2012,Drama|Action,Omar Novak,France,French,101.0,17520241.0,43520875.0,6.7,167220,Drama,2,26000634.0,1.484,Good,Low,2010
+497,The Radiant Mirror,2020-06-04,2020,Sci-Fi|Action,Mateo Tanaka,Japan,Japanese,98.0,171438621.0,971738302.0,6.9,153647,Sci-Fi,2,800299681.0,4.6681,Good,High,2020
+498,The Distant Mirror,2018-08-02,2018,Drama,Mateo Tanaka,USA,English,104.0,11752482.0,74099445.0,7.1,178464,Drama,1,62346963.0,5.305,Good,Low,2010
+499,The Scarlet Mirror,2000-01-25,2000,Crime|Horror,Priya Sharma,India,Hindi,138.0,23845296.0,59388489.0,8.8,88981,Crime,2,35543193.0,1.4906,Excellent,Medium,2000
+500,The Hidden Lantern 6,2005-11-17,2005,Crime|Horror,Ravi Brown,USA,English,170.0,53926975.0,25888736.0,7.8,32759,Crime,2,-28038239.0,-0.5199,Excellent,Medium,2000
+501,The Wild Frontier 5,2022-03-16,2022,Horror|Crime,Kenji Weber,France,French,77.0,,5992111.0,6.7,136115,Horror,2,,,Good,,2020
+502,The Burning Orchard,2018-01-15,2018,Action|Animation,Ravi Costa,USA,English,103.0,72361556.0,472248389.0,6.4,123661,Action,2,399886833.0,5.5262,Average,High,2010
+503,The Radiant River 7,2019-12-17,2019,Drama,Noah Patel,India,Hindi,98.0,20656521.0,28240904.0,6.3,34566,Drama,1,7584383.0,0.3672,Average,Medium,2010
+504,The Lonely Frontier 2,2021-08-06,2021,Animation|Comedy,Ananya Kim,USA,English,121.0,49885139.0,,7.5,162754,Animation,2,,,Excellent,Medium,2020
+505,The Frozen Kingdom,2021-08-22,2021,Horror,Aarav Ali,USA,English,138.0,16370498.0,123381218.0,7.0,219292,Horror,1,107010720.0,6.5368,Good,Low,2020
+506,The Distant Horizon,2019-05-10,2019,Thriller,Omar Nair,UK,English,126.0,49641764.0,139783007.0,7.0,31240,Thriller,1,90141243.0,1.8158,Good,Medium,2010
+507,The Scarlet Mirror 3,2014-07-25,2014,Adventure|Animation,Maya Rossi,France,French,121.0,55754968.0,87586949.0,7.1,109001,Adventure,2,31831981.0,0.5709,Good,Medium,2010
+508,The Midnight Summit,2014-08-14,2014,Sci-Fi|Romance,Maya Weber,India,Hindi,129.0,,236342894.0,5.7,34655,Sci-Fi,2,,,Average,,2010
+509,The Iron Melody 6,2024-02-18,2024,Action,Sofia Patel,USA,English,139.0,75146548.0,110046335.0,6.1,113933,Action,1,34899787.0,0.4644,Average,High,2020
+510,The Crimson Garden 2,2004-11-24,2004,Thriller,Liam Costa,USA,English,110.0,67575059.0,199245865.0,7.1,169478,Thriller,1,131670806.0,1.9485,Good,High,2000
+511,The Electric Orchard 6,2019-09-22,2019,Sci-Fi,Maya Park,USA,English,105.0,137159619.0,956278788.0,6.5,162619,Sci-Fi,1,819119169.0,5.972,Good,High,2010
+512,The Velvet Circuit 5,2000-12-23,2000,Horror,Ravi Costa,India,Hindi,104.0,7370924.0,,5.7,45544,Horror,1,,,Average,Low,2000
+513,The Crystal Harbour 7,2011-09-12,2011,Romance|Sci-Fi,Zara Rossi,USA,English,117.0,36581339.0,140951332.0,6.7,130080,Romance,2,104369993.0,2.8531,Good,Medium,2010
+514,The Lonely Fortress 4,2019-02-04,2019,Drama,Omar Tanaka,USA,English,147.0,,551810683.0,7.0,68367,Drama,1,,,Good,,2010
+515,The Midnight Orchard 4,2024-09-13,2024,Horror,Ines Park,UK,English,88.0,4180091.0,23549760.0,5.1,40532,Horror,1,19369669.0,4.6338,Poor,Low,2020
+516,The Lonely Lantern,2014-11-01,2014,Animation,Ines Patel,USA,English,133.0,51123358.0,134224278.0,6.9,131696,Animation,1,83100920.0,1.6255,Good,Medium,2010
+517,The Scarlet Harbour 5,2005-12-07,2005,Thriller,Felix Patel,UK,English,128.0,,125442906.0,6.0,34802,Thriller,1,,,Average,,2000
+518,The Silent Kingdom,2014-07-28,2014,Comedy,Clara Park,France,French,119.0,23882635.0,7732286.0,5.3,11587,Comedy,1,-16150349.0,-0.6762,Poor,Medium,2010
+519,The Crystal Signal,2019-05-25,2019,Sci-Fi,Sofia Brown,USA,English,141.0,,480623225.0,5.4,37283,Sci-Fi,1,,,Poor,,2010
+520,The Distant Voyage,2015-10-02,2015,Comedy|Horror,Kenji Patel,India,Hindi,130.0,33876088.0,77799566.0,6.5,91809,Comedy,2,43923478.0,1.2966,Good,Medium,2010
+521,The Silent River,2018-10-10,2018,Drama,Omar Muller,USA,English,144.0,39886967.0,133619891.0,6.8,143447,Drama,1,93732924.0,2.35,Good,Medium,2010
+522,The Hidden Orchard 7,2023-03-28,2023,Sci-Fi,Clara Brown,UK,English,129.0,86822495.0,226984324.0,7.4,162956,Sci-Fi,1,140161829.0,1.6143,Good,High,2020
+523,The Golden Monsoon 5,2007-11-02,2007,Animation|Adventure,Omar Kim,USA,English,,57534783.0,697697629.0,9.0,379591,Animation,2,640162846.0,11.1265,Excellent,Medium,2000
+524,The Shadow Garden 3,2001-10-09,2001,Romance,Unknown,USA,English,82.0,5717775.0,4740972.0,6.2,75238,Romance,1,-976803.0,-0.1708,Average,Low,2000
+525,The Crimson Kingdom 9,2014-08-10,2014,Adventure,Aarav Costa,USA,English,122.0,55751506.0,110677058.0,7.0,188489,Adventure,1,54925552.0,0.9852,Good,Medium,2010
+526,The Midnight Fortress,2006-09-08,2006,Thriller,Felix Muller,USA,English,112.0,71091663.0,198769773.0,6.3,82039,Thriller,1,127678110.0,1.796,Average,High,2000
+527,The Broken Mirror 8,2021-08-04,2021,Crime|Sci-Fi,Zara Tanaka,Japan,Japanese,121.0,127731692.0,236577523.0,7.2,168980,Crime,2,108845831.0,0.8521,Good,High,2020
+528,The Hidden Monsoon 8,2005-03-10,2005,Animation,Felix Dubois,USA,English,94.0,169189292.0,2193039711.0,7.5,181965,Animation,1,2023850419.0,11.962,Excellent,High,2000
+529,The Distant Fortress 8,2024-06-14,2024,Horror|Romance|Sci-Fi,Omar Singh,USA,English,106.0,5290990.0,6865250.0,7.4,191738,Horror,3,1574260.0,0.2975,Good,Low,2020
+530,The Lonely Circuit 5,2005-01-04,2005,Drama,Maya Singh,India,Hindi,99.0,167979188.0,837740918.0,8.7,118852,Drama,1,669761730.0,3.9872,Excellent,High,2000
+531,The Midnight Compass 3,2010-05-23,2010,Horror,Aarav Patel,India,Hindi,103.0,13093506.0,23592671.0,5.2,44304,Horror,1,10499165.0,0.8019,Poor,Low,2010
+532,The Golden Monsoon,2011-03-04,2011,Romance,Lena Costa,Australia,English,123.0,14400320.0,79418438.0,6.3,62402,Romance,1,65018118.0,4.515,Average,Low,2010
+533,The Wild Melody,2016-08-20,2016,Drama,Noah Garcia,USA,English,83.0,,94336096.0,7.2,191755,Drama,1,,,Good,,2010
+534,The Hidden Monsoon 7,2014-06-18,2014,Sci-Fi,Ravi Tanaka,India,Hindi,96.0,88030473.0,52928352.0,6.4,120821,Sci-Fi,1,-35102121.0,-0.3987,Average,High,2010
+535,The Wild Voyage 4,2006-04-25,2006,Crime|Action,Ananya Sharma,USA,English,130.0,17278985.0,41801134.0,8.7,77316,Crime,2,24522149.0,1.4192,Excellent,Low,2000
+536,The Lonely Signal,2012-12-17,2012,Action|Crime,Sofia Brown,Germany,German,132.0,,361898478.0,6.8,144257,Action,2,,,Good,,2010
+537,The Burning Compass 3,2014-02-21,2014,Action|Romance,Omar Nair,Australia,English,97.0,145874357.0,349110014.0,8.1,39610,Action,2,203235657.0,1.3932,Excellent,High,2010
+538,The Iron Monsoon 5,2005-03-14,2005,Thriller|Sci-Fi,Priya Brown,USA,English,126.0,85894420.0,1349167466.0,8.2,269595,Thriller,2,1263273046.0,14.7073,Excellent,High,2000
+539,The Midnight Mirror 5,2009-03-04,2009,Horror,Aarav Dubois,India,Hindi,92.0,6946119.0,10317008.0,6.2,105908,Horror,1,3370889.0,0.4853,Average,Low,2000
+540,The Golden Melody,2003-10-22,2003,Romance,Unknown,India,Hindi,80.0,36965788.0,231138643.0,7.7,117011,Romance,1,194172855.0,5.2528,Excellent,Medium,2000
+541,The Wild Kingdom 4,2004-08-22,2004,Comedy,Mateo Patel,Japan,Japanese,100.0,41597642.0,36936699.0,6.0,36678,Comedy,1,-4660943.0,-0.112,Average,Medium,2000
+542,The Electric Mirror 2,2007-09-15,2007,Animation|Action,Sofia Muller,India,Hindi,82.0,75255093.0,322901627.0,6.3,84331,Animation,2,247646534.0,3.2908,Average,High,2000
+543,The Shadow Monsoon 4,2008-09-05,2008,Drama,Sofia Ali,France,French,94.0,23703590.0,63466938.0,6.9,170952,Drama,1,39763348.0,1.6775,Good,Medium,2000
+544,The Golden Horizon 5,2004-12-17,2004,Comedy,Priya Dubois,India,Hindi,84.0,52739955.0,185661785.0,6.7,33996,Comedy,1,132921830.0,2.5203,Good,Medium,2000
+545,The Broken Summit 4,2017-10-20,2017,Thriller|Comedy,Liam Novak,Australia,English,111.0,38535170.0,57619596.0,6.8,160493,Thriller,2,19084426.0,0.4952,Good,Medium,2010
+546,The Hidden Voyage,2005-12-19,2005,Comedy|Animation,Kenji Tanaka,USA,English,104.0,25889612.0,197703771.0,6.7,70357,Comedy,2,171814159.0,6.6364,Good,Medium,2000
+547,The Iron Monsoon 3,2016-12-11,2016,Crime,Mateo Novak,Japan,Japanese,127.0,42917570.0,52578221.0,5.6,42560,Crime,1,9660651.0,0.2251,Average,Medium,2010
+548,The Iron Signal,2013-12-14,2013,Thriller|Romance,Lena Novak,France,French,111.0,27154555.0,,8.0,213615,Thriller,2,,,Excellent,Medium,2010
+549,The Iron Archive 3,2022-11-13,2022,Romance|Sci-Fi,Maya Kim,India,Hindi,111.0,19243632.0,63987272.0,8.3,275606,Romance,2,44743640.0,2.3251,Excellent,Low,2020
+550,The Midnight Orchard 5,2011-11-24,2011,Thriller,Lena Sharma,South Korea,Korean,91.0,32287384.0,119738992.0,6.8,51525,Thriller,1,87451608.0,2.7085,Good,Medium,2010
+551,The Distant Signal 8,2000-05-25,2000,Romance,Priya Tanaka,Australia,English,109.0,27489501.0,75588510.0,7.3,101874,Romance,1,48099009.0,1.7497,Good,Medium,2000
+552,The Crystal Monsoon,2024-07-11,2024,Drama,Clara Brown,USA,English,133.0,24475099.0,43281334.0,6.7,170321,Drama,1,18806235.0,0.7684,Good,Medium,2020
+553,The Electric Circuit,2015-07-20,2015,Drama|Sci-Fi,Liam Tanaka,India,Hindi,88.0,,63132563.0,5.7,17847,Drama,2,,,Average,,2010
+554,The Gentle Frontier,2004-08-08,2004,Drama,Ines Ali,USA,English,108.0,,25138766.0,7.0,143524,Drama,1,,,Good,,2000
+555,The Lonely Kingdom 6,2007-07-24,2007,Action,Mateo Dubois,India,Hindi,111.0,61608241.0,94404529.0,7.2,157757,Action,1,32796288.0,0.5323,Good,High,2000
+556,The Iron Melody,2007-12-16,2007,Drama|Animation,Felix Kim,Australia,English,74.0,6282306.0,18116682.0,6.9,136275,Drama,2,11834376.0,1.8838,Good,Low,2000
+557,The Lonely Compass,2002-12-01,2002,Animation|Sci-Fi,Clara Costa,India,Hindi,102.0,33845303.0,202998059.0,7.7,157192,Animation,2,169152756.0,4.9978,Excellent,Medium,2000
+558,The Hidden Frontier 9,2009-06-19,2009,Sci-Fi,Sofia Garcia,USA,English,110.0,,148413008.0,6.1,74879,Sci-Fi,1,,,Average,,2000
+559,The Shadow Melody,2023-08-05,2023,Comedy|Animation,Felix Brown,USA,English,124.0,55157507.0,467156055.0,7.2,52676,Comedy,2,411998548.0,7.4695,Good,Medium,2020
+560,The Iron Compass 6,2012-01-11,2012,Comedy|Adventure,Omar Rossi,India,Hindi,115.0,59588666.0,196697007.0,7.7,34037,Comedy,2,137108341.0,2.3009,Excellent,Medium,2010
+561,The Golden Mirror 9,2005-01-18,2005,Sci-Fi|Drama|Animation,Sofia Rossi,USA,English,90.0,118627022.0,426985960.0,8.0,250417,Sci-Fi,3,308358938.0,2.5994,Excellent,High,2000
+562,The Midnight Archive,2018-04-27,2018,Sci-Fi|Adventure,Clara Tanaka,USA,English,127.0,,318014187.0,6.3,127007,Sci-Fi,2,,,Average,,2010
+563,The Crimson Archive 9,2021-04-10,2021,Thriller|Sci-Fi|Drama,Lena Park,USA,English,86.0,120364646.0,874523643.0,6.5,91860,Thriller,3,754158997.0,6.2656,Good,High,2020
+564,The Golden Compass 3,2010-10-18,2010,Sci-Fi,Priya Singh,Japan,Japanese,144.0,,209760526.0,6.7,125809,Sci-Fi,1,,,Good,,2010
+565,The Crystal Harbour 6,2012-01-02,2012,Comedy|Thriller|Romance,Omar Tanaka,France,French,131.0,57772473.0,100864375.0,6.9,170567,Comedy,3,43091902.0,0.7459,Good,Medium,2010
+566,The Midnight Lantern 5,2021-07-22,2021,Drama,Zara Tanaka,Germany,German,106.0,42261601.0,65738094.0,7.4,284736,Drama,1,23476493.0,0.5555,Good,Medium,2020
+567,The Scarlet Melody,2006-03-18,2006,Romance|Action,Felix Brown,UK,English,122.0,11885691.0,4481485.0,5.5,64575,Romance,2,-7404206.0,-0.623,Average,Low,2000
+568,The Iron Frontier 6,2009-01-27,2009,Thriller|Adventure,Omar Brown,USA,English,134.0,62257257.0,33353213.0,8.2,55620,Thriller,2,-28904044.0,-0.4643,Excellent,High,2000
+569,The Shadow Kingdom,2023-03-21,2023,Drama|Action,Noah Singh,USA,English,142.0,49927609.0,126409396.0,7.7,240323,Drama,2,76481787.0,1.5319,Excellent,Medium,2020
+570,The Lonely Harbour,2002-06-12,2002,Comedy,Maya Patel,Japan,Japanese,121.0,12519703.0,5129829.0,6.3,97012,Comedy,1,-7389874.0,-0.5903,Average,Low,2000
+571,The Wild Signal,2024-08-16,2024,Action|Sci-Fi,Kenji Weber,Australia,English,123.0,46997946.0,199554016.0,5.3,48162,Action,2,152556070.0,3.246,Poor,Medium,2020
+572,The Burning River 4,2012-07-14,2012,Crime,Lena Weber,USA,English,85.0,16973195.0,26663581.0,6.8,141256,Crime,1,9690386.0,0.5709,Good,Low,2010
+573,The Distant Monsoon,2004-06-21,2004,Sci-Fi|Comedy,Zara Tanaka,South Korea,Korean,73.0,390547684.0,970333024.0,6.8,67049,Sci-Fi,2,579785340.0,1.4845,Good,High,2000
+574,The Gentle Melody 5,2010-11-19,2010,Sci-Fi,Kenji Park,Australia,English,110.0,230497743.0,355783740.0,7.2,129170,Sci-Fi,1,125285997.0,0.5435,Good,High,2010
+575,The Hidden Compass 2,2021-08-16,2021,Adventure|Action,Felix Brown,USA,English,103.0,85576429.0,282033400.0,7.6,118107,Adventure,2,196456971.0,2.2957,Excellent,High,2020
+576,The Broken Melody 8,2005-01-19,2005,Sci-Fi,Ananya Weber,USA,English,124.0,113193946.0,141787716.0,5.7,46455,Sci-Fi,1,28593770.0,0.2526,Average,High,2000
+577,The Radiant Orchard 7,2002-06-28,2002,Drama|Animation,Mateo Tanaka,Australia,English,74.0,22906815.0,67467217.0,7.7,119032,Drama,2,44560402.0,1.9453,Excellent,Medium,2000
+578,The Scarlet Monsoon 9,2021-07-14,2021,Adventure|Action,Felix Patel,South Korea,Korean,116.0,26102399.0,,6.7,202171,Adventure,2,,,Good,Medium,2020
+579,The Iron Labyrinth 6,2008-04-25,2008,Adventure,Liam Garcia,USA,English,138.0,59358227.0,108932901.0,8.1,31883,Adventure,1,49574674.0,0.8352,Excellent,Medium,2000
+580,The Gentle Garden 9,2020-09-07,2020,Drama,Clara Tanaka,USA,English,146.0,5629046.0,3252405.0,7.7,248405,Drama,1,-2376641.0,-0.4222,Excellent,Low,2020
+581,The Shadow Harbour 5,2008-07-17,2008,Animation,Zara Tanaka,USA,English,97.0,52792846.0,131661087.0,7.4,108752,Animation,1,78868241.0,1.4939,Good,Medium,2000
+582,The Burning River,2020-12-22,2020,Crime|Animation|Adventure,Liam Singh,UK,English,125.0,36376474.0,102109982.0,8.4,277864,Crime,3,65733508.0,1.807,Excellent,Medium,2020
+583,The Golden Orchard 7,2014-08-11,2014,Drama,Unknown,UK,English,187.0,21748705.0,4443323.0,6.1,109279,Drama,1,-17305382.0,-0.7957,Average,Medium,2010
+584,The Lonely Fortress 8,2013-03-07,2013,Action,Sofia Sharma,USA,English,128.0,28043426.0,61753210.0,7.1,97062,Action,1,33709784.0,1.2021,Good,Medium,2010
+585,The Hidden Circuit 2,2015-02-03,2015,Horror|Thriller,Felix Nair,USA,English,112.0,4575948.0,31881020.0,5.1,38212,Horror,2,27305072.0,5.9671,Poor,Low,2010
+586,The Hidden River,2015-06-26,2015,Comedy|Action,Kenji Dubois,USA,English,140.0,42813646.0,180345703.0,6.1,77027,Comedy,2,137532057.0,3.2123,Average,Medium,2010
+587,The Radiant Garden 7,2013-06-26,2013,Comedy|Horror,Ines Ali,Germany,German,114.0,153104942.0,157544723.0,5.8,85226,Comedy,2,4439781.0,0.029,Average,High,2010
+588,The Midnight Frontier,2019-08-08,2019,Drama|Sci-Fi,Ines Sharma,Japan,Japanese,121.0,30368332.0,262192433.0,6.9,86933,Drama,2,231824101.0,7.6337,Good,Medium,2010
+589,The Distant Summit,2006-05-07,2006,Comedy,Kenji Rossi,USA,English,94.0,42290763.0,273431132.0,6.7,18240,Comedy,1,231140369.0,5.4655,Good,Medium,2000
+590,The Hidden Fortress,2017-06-18,2017,Animation,Unknown,USA,English,145.0,48111519.0,100752930.0,7.2,56174,Animation,1,52641411.0,1.0942,Good,Medium,2010
+591,The Frozen Labyrinth 8,2020-08-03,2020,Drama|Horror,Liam Patel,Japan,Japanese,145.0,52874793.0,38951299.0,6.7,47484,Drama,2,-13923494.0,-0.2633,Good,Medium,2020
+592,The Shadow Mirror,2007-03-18,2007,Adventure,Liam Tanaka,USA,English,86.0,65014922.0,,6.9,85262,Adventure,1,,,Good,High,2000
+593,The Midnight Circuit 2,2020-12-23,2020,Sci-Fi|Comedy,Lena Garcia,USA,English,132.0,61027753.0,137319215.0,6.1,19407,Sci-Fi,2,76291462.0,1.2501,Average,High,2020
+594,The Wild Empire 9,2000-09-12,2000,Drama,Omar Brown,USA,English,125.0,,21589606.0,7.6,162263,Drama,1,,,Excellent,,2000
+595,The Gentle Circuit 7,2008-04-07,2008,Horror|Crime,Zara Tanaka,USA,English,78.0,1534988.0,3071369.0,5.3,54758,Horror,2,1536381.0,1.0009,Poor,Low,2000
+596,The Velvet Harbour 4,2010-11-28,2010,Comedy,Ines Garcia,South Korea,Korean,135.0,50624086.0,358188166.0,5.4,45220,Comedy,1,307564080.0,6.0754,Poor,Medium,2010
+597,The Silent Harbour,2000-02-09,2000,Crime,Lena Sharma,Germany,German,118.0,22088087.0,42891615.0,7.3,59830,Crime,1,20803528.0,0.9418,Good,Medium,2000
+598,The Lonely Kingdom 2,2015-07-27,2015,Animation|Adventure,Ravi Costa,USA,English,95.0,55255279.0,127567857.0,7.2,60443,Animation,2,72312578.0,1.3087,Good,Medium,2010
+599,The Golden Circuit,2023-04-23,2023,Romance|Crime|Drama,Maya Rossi,France,French,111.0,65644055.0,319854258.0,7.0,106369,Romance,3,254210203.0,3.8726,Good,High,2020
