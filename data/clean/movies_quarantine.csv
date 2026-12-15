@@ -1,0 +1,7 @@
+movie_id,title,release_date,release_year,genres,director,country,language,runtime_min,budget_usd,revenue_usd,rating,votes,quarantine_reason
+93,The Midnight Empire,2016-08-05,2016,Comedy,Lena Weber,South Korea,Korean,121,23283148.0,92449592.0,13.9,129445,rating outside 0-10
+199,The Burning Summit 6,2015-07-28,2015,Animation,Priya Weber,UK,English,108,62580812.0,552823708.0,12.0,227439,rating outside 0-10
+238,The Electric Harbour,2022-03-07,2022,Crime|Adventure,Felix Singh,USA,English,113,40342678.0,70807445.0,12.6,421904,rating outside 0-10
+290,The Gentle Frontier 8,2023-08-16,2023,Romance|Crime,Ines Patel,USA,English,91,13297461.0,52518265.0,13.3,74852,rating outside 0-10
+357,The Scarlet Frontier 3,2004-04-17,2004,Sci-Fi|Adventure,Ravi Muller,USA,English,98,158865957.0,738428865.0,12.2,58215,rating outside 0-10
+600,The Radiant Labyrinth 7,2023-07-12,2023,Sci-Fi,Lena Garcia,France,French,101,148564040.0,115017138.0,10.6,109936,rating outside 0-10
