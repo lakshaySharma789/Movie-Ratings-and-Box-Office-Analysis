@@ -1,0 +1,196 @@
+{
+  "movies_analysed": 594,
+  "year_min": 2000,
+  "year_max": 2024,
+  "avg_rating": 6.83,
+  "median_rating": 6.9,
+  "total_revenue_usd": 130134570564,
+  "movies_with_revenue": 549,
+  "avg_revenue_usd": 237039290,
+  "total_profit_usd": 89334802878,
+  "movies_with_profit": 494,
+  "avg_profit_usd": 180839681,
+  "median_roi": 1.7,
+  "pct_profitable": 87.7,
+  "top_genre_by_avg_rating": {
+    "genre": "Drama",
+    "avg_rating": 7.15,
+    "movies": 99
+  },
+  "top_genre_by_total_revenue": {
+    "genre": "Animation",
+    "total_revenue_usd": 35432354303,
+    "movies": 100
+  },
+  "top_movie_by_profit": {
+    "title": "The Iron Monsoon",
+    "release_year": 2012,
+    "primary_genre": "Adventure",
+    "rating": 6.3,
+    "profit_usd": 4951854272
+  },
+  "top10_by_profit": [
+    {
+      "title": "The Iron Monsoon",
+      "release_year": 2012,
+      "primary_genre": "Adventure",
+      "rating": 6.3,
+      "budget_usd": 180159243,
+      "revenue_usd": 5132013515,
+      "profit_usd": 4951854272
+    },
+    {
+      "title": "The Frozen Horizon 8",
+      "release_year": 2013,
+      "primary_genre": "Animation",
+      "rating": 7.0,
+      "budget_usd": 68761413,
+      "revenue_usd": 3401073504,
+      "profit_usd": 3332312091
+    },
+    {
+      "title": "The Wild Lantern",
+      "release_year": 2019,
+      "primary_genre": "Adventure",
+      "rating": 6.1,
+      "budget_usd": 232393455,
+      "revenue_usd": 2689727835,
+      "profit_usd": 2457334380
+    },
+    {
+      "title": "The Frozen Signal",
+      "release_year": 2020,
+      "primary_genre": "Sci-Fi",
+      "rating": 6.9,
+      "budget_usd": 325465098,
+      "revenue_usd": 2581645666,
+      "profit_usd": 2256180568
+    },
+    {
+      "title": "The Crimson Garden",
+      "release_year": 2000,
+      "primary_genre": "Animation",
+      "rating": 8.7,
+      "budget_usd": 81369296,
+      "revenue_usd": 2309899078,
+      "profit_usd": 2228529782
+    },
+    {
+      "title": "The Hidden Monsoon 8",
+      "release_year": 2005,
+      "primary_genre": "Animation",
+      "rating": 7.5,
+      "budget_usd": 169189292,
+      "revenue_usd": 2193039711,
+      "profit_usd": 2023850419
+    },
+    {
+      "title": "The Shadow Lantern 8",
+      "release_year": 2023,
+      "primary_genre": "Animation",
+      "rating": 8.0,
+      "budget_usd": 196739112,
+      "revenue_usd": 2028040957,
+      "profit_usd": 1831301845
+    },
+    {
+      "title": "The Radiant Fortress 7",
+      "release_year": 2005,
+      "primary_genre": "Animation",
+      "rating": 7.2,
+      "budget_usd": 207710368,
+      "revenue_usd": 1583455061,
+      "profit_usd": 1375744693
+    },
+    {
+      "title": "The Iron Monsoon 5",
+      "release_year": 2005,
+      "primary_genre": "Thriller",
+      "rating": 8.2,
+      "budget_usd": 85894420,
+      "revenue_usd": 1349167466,
+      "profit_usd": 1263273046
+    },
+    {
+      "title": "The Distant Empire 2",
+      "release_year": 2022,
+      "primary_genre": "Comedy",
+      "rating": 7.2,
+      "budget_usd": 126459668,
+      "revenue_usd": 1328315019,
+      "profit_usd": 1201855351
+    }
+  ],
+  "genre_stats": [
+    {
+      "genre": "Drama",
+      "movies": 99,
+      "avg_rating": 7.15,
+      "avg_revenue_usd": 136398921,
+      "total_revenue_usd": 12139504026
+    },
+    {
+      "genre": "Animation",
+      "movies": 100,
+      "avg_rating": 7.11,
+      "avg_revenue_usd": 380993057,
+      "total_revenue_usd": 35432354303
+    },
+    {
+      "genre": "Adventure",
+      "movies": 84,
+      "avg_rating": 7.03,
+      "avg_revenue_usd": 338470700,
+      "total_revenue_usd": 26062243958
+    },
+    {
+      "genre": "Thriller",
+      "movies": 85,
+      "avg_rating": 6.98,
+      "avg_revenue_usd": 198152535,
+      "total_revenue_usd": 15852202806
+    },
+    {
+      "genre": "Crime",
+      "movies": 83,
+      "avg_rating": 6.96,
+      "avg_revenue_usd": 168537029,
+      "total_revenue_usd": 12808814261
+    },
+    {
+      "genre": "Sci-Fi",
+      "movies": 115,
+      "avg_rating": 6.86,
+      "avg_revenue_usd": 318537620,
+      "total_revenue_usd": 33764987732
+    },
+    {
+      "genre": "Romance",
+      "movies": 111,
+      "avg_rating": 6.78,
+      "avg_revenue_usd": 153998369,
+      "total_revenue_usd": 15245838604
+    },
+    {
+      "genre": "Action",
+      "movies": 82,
+      "avg_rating": 6.74,
+      "avg_revenue_usd": 242203322,
+      "total_revenue_usd": 18891859151
+    },
+    {
+      "genre": "Comedy",
+      "movies": 78,
+      "avg_rating": 6.57,
+      "avg_revenue_usd": 247375665,
+      "total_revenue_usd": 18305799243
+    },
+    {
+      "genre": "Horror",
+      "movies": 88,
+      "avg_rating": 6.33,
+      "avg_revenue_usd": 126746204,
+      "total_revenue_usd": 10393188756
+    }
+  ]
+}

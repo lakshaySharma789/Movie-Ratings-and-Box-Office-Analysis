@@ -1,0 +1,10 @@
+metric,python_value,sql_value,difference,status
+movies_analysed,594.0,594.0,0.0,PASS
+bridge_rows,925.0,925.0,0.0,PASS
+total_revenue_usd,130134570564.0,130134570564.0,0.0,PASS
+total_profit_usd,89334802878.0,89334802878.0,0.0,PASS
+avg_rating,6.8347,6.8347,0.0,PASS
+movies_with_profit,494.0,494.0,0.0,PASS
+avg_rating_drama,7.1515,7.1515,0.0,PASS
+avg_rating_animation,7.11,7.11,0.0,PASS
+avg_rating_action,6.739,6.739,0.0,PASS

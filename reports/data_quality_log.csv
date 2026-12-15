@@ -1,0 +1,13 @@
+issue,rule_applied,rows_affected
+raw_rows_read,rows read from data/raw/movies_raw.csv,608
+exact_duplicate_rows,"keep first occurrence, remove exact duplicates",8
+invalid_rating,quarantine rows with rating outside 0-10,6
+inconsistent_genre_text,strip whitespace and Title-Case each genre,60
+missing_director,fill missing director with 'Unknown',20
+invalid_runtime,set runtime <= 0 to missing,5
+missing_budget_usd,"keep as unknown (missing), exclude from profit/ROI",40
+zero_budget_usd,"treat 0 as unknown (missing), exclude from profit/ROI",15
+missing_revenue_usd,"keep as unknown (missing), exclude from profit/ROI",10
+zero_revenue_usd,"treat 0 as unknown (missing), exclude from profit/ROI",35
+profit_unknown,profit/ROI left missing where budget or revenue unknown,100
+clean_rows_written,rows written to data/clean/movies_clean.csv,594

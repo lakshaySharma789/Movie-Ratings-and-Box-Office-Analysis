@@ -1,0 +1,18 @@
+test,result,detail
+no_duplicate_movie_keys,PASS,(594 clean movies)
+no_duplicate_bridge_pairs,PASS,(925 bridge rows)
+no_missing_required_fields,PASS,
+rating_range_0_10,PASS,
+year_range,PASS,
+money_positive_or_missing,PASS,(zero budget/revenue must be unknown/missing)
+runtime_positive_or_missing,PASS,
+profit_definition,PASS,(494 movies with known profit)
+raw_reconciles_to_clean_plus_quarantine_plus_duplicates,PASS,(raw 608 = clean 594 + quarantine 6 + 8 duplicates)
+every_bridge_movie_exists,PASS,
+every_movie_has_a_genre,PASS,
+python_total_equals_sql_total,PASS,"(SQL revenue 130,134,570,564, profit 89,334,802,878)"
+every_fact_row_has_dimension,PASS,(0 orphans)
+every_bridge_row_has_genre_dimension,PASS,
+manual_genre_average_drama,PASS,"(manual avg rating 7.15 over 99 movies, avg revenue USD 136,398,922)"
+manual_genre_average_animation,PASS,"(manual avg rating 7.11 over 100 movies, avg revenue USD 380,993,057)"
+manual_genre_average_action,PASS,"(manual avg rating 6.74 over 82 movies, avg revenue USD 242,203,322)"
