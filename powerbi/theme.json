@@ -1,0 +1,24 @@
+{
+  "name": "Movie Box Office",
+  "dataColors": ["#E50914", "#F5C518", "#2E86AB", "#7FB069", "#9B5DE5",
+                 "#F15BB5", "#00BBF9", "#8AC926", "#FF7B00", "#6C757D"],
+  "background": "#0E1117",
+  "foreground": "#FAFAFA",
+  "tableAccent": "#E50914",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"fontColor": {"solid": {"color": "#FAFAFA"}},
+                   "fontSize": 13, "fontFamily": "Segoe UI Semibold"}],
+        "labels": [{"color": {"solid": {"color": "#FAFAFA"}}}]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{"color": {"solid": {"color": "#F5C518"}},
+                    "fontSize": 28, "fontFamily": "Segoe UI Semibold"}],
+        "categoryLabels": [{"color": {"solid": {"color": "#B8BDC7"}}}]
+      }
+    }
+  }
+}

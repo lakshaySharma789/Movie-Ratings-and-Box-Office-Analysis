@@ -1,0 +1,67 @@
+-- DAX measures for Movie Ratings and Box-Office Analysis.
+-- Paste each measure into Power BI Desktop (Modelling > New measure)
+-- after loading powerbi/datasets/*.csv and creating the relationships
+-- described in powerbi/data_model.md.
+
+Movies Analysed =
+COUNTROWS ( fact_movie_performance )
+
+Average Rating =
+AVERAGE ( fact_movie_performance[rating] )
+
+Median Rating =
+MEDIAN ( fact_movie_performance[rating] )
+
+Total Revenue USD =
+SUM ( fact_movie_performance[revenue_usd] )
+
+Movies With Revenue =
+COUNT ( fact_movie_performance[revenue_usd] )
+
+Average Revenue USD =
+AVERAGE ( fact_movie_performance[revenue_usd] )
+
+Total Budget USD =
+SUM ( fact_movie_performance[budget_usd] )
+
+Total Profit USD =
+SUM ( fact_movie_performance[profit_usd] )
+
+Movies With Profit =
+COUNT ( fact_movie_performance[profit_usd] )
+
+Average Profit USD =
+AVERAGE ( fact_movie_performance[profit_usd] )
+
+Median ROI =
+MEDIAN ( fact_movie_performance[roi] )
+
+Profitable Movies =
+COUNTROWS ( FILTER ( fact_movie_performance,
+                     fact_movie_performance[profit_usd] > 0 ) )
+
+Pct Profitable =
+DIVIDE ( [Profitable Movies], [Movies With Profit] )
+
+Loss Making Movies =
+COUNTROWS ( FILTER ( fact_movie_performance,
+                     fact_movie_performance[profit_usd] < 0 ) )
+
+Total Votes =
+SUM ( fact_movie_performance[votes] )
+
+Revenue Change vs Prev Year =
+VAR CurrentRevenue = [Total Revenue USD]
+VAR PrevRevenue =
+    CALCULATE ( [Total Revenue USD],
+                FILTER ( ALL ( dim_year ),
+                         dim_year[release_year]
+                             = MAX ( dim_year[release_year] ) - 1 ) )
+RETURN
+    IF ( ISBLANK ( PrevRevenue ), BLANK (), CurrentRevenue - PrevRevenue )
+
+Top Movie Profit USD =
+MAX ( fact_movie_performance[profit_usd] )
+
+Genre Movie Rows =
+COUNTROWS ( bridge_movie_genre )
