@@ -1,0 +1,10 @@
+flowchart LR
+    DM[dim_movie<br/>movie_id PK, title, director,<br/>country, language, primary_genre]
+    DY[dim_year<br/>release_year PK, decade]
+    DG[dim_genre<br/>genre PK]
+    BR[bridge_movie_genre<br/>movie_id PK/FK, genre PK/FK]
+    F[fact_movie<br/>movie_id PK/FK, release_year FK,<br/>budget, revenue, profit, ROI,<br/>rating, votes, bands]
+    DM --> F
+    DY --> F
+    F --> BR
+    DG --> BR

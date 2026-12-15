@@ -1,0 +1,38 @@
+erDiagram
+    dim_movie ||--|| fact_movie : "movie_id"
+    dim_year ||--o{ fact_movie : "release_year"
+    fact_movie ||--o{ bridge_movie_genre : "movie_id"
+    dim_genre ||--o{ bridge_movie_genre : "genre"
+    dim_movie {
+        int movie_id PK
+        string title
+        date release_date
+        string director
+        string country
+        string language
+        string primary_genre
+    }
+    dim_year {
+        int release_year PK
+        int decade
+    }
+    dim_genre {
+        string genre PK
+    }
+    fact_movie {
+        int movie_id PK
+        int release_year FK
+        int runtime_min
+        int budget_usd
+        int revenue_usd
+        int profit_usd
+        float roi
+        float rating
+        int votes
+        string rating_band
+        string budget_band
+    }
+    bridge_movie_genre {
+        int movie_id PK
+        string genre PK
+    }
