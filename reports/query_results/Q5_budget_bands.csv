@@ -1,0 +1,4 @@
+budget_band,movies_with_budget,movies_with_profit,avg_profit_usd,avg_roi,loss_making_movies
+Low,126,111,39513081.0,3.326,13
+Medium,239,222,105560982.0,2.634,30
+High,174,161,382076477.0,3.245,18
