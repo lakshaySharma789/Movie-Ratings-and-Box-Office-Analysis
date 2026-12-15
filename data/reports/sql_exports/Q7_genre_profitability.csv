@@ -1,0 +1,11 @@
+genre,movies_with_profit,profitable_movies,pct_profitable,avg_profit_usd
+Animation,87,81,93.1,312877718.0
+Thriller,73,67,91.8,156340809.0
+Comedy,69,62,89.9,204771826.0
+Adventure,69,62,89.9,277824181.0
+Horror,72,64,88.9,101045945.0
+Sci-Fi,92,81,88.0,239968848.0
+Romance,88,77,87.5,110892965.0
+Drama,80,69,86.3,90539517.0
+Crime,67,56,83.6,121399682.0
+Action,69,57,82.6,134640651.0

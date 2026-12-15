@@ -1,0 +1,9 @@
+country,language,movies,avg_rating,avg_revenue_usd
+USA,English,258,6.84,253579610.0
+India,Hindi,80,6.88,217977292.0
+UK,English,61,6.6,175326095.0
+Australia,English,47,6.89,225732699.0
+France,French,44,7.1,238922357.0
+Japan,Japanese,44,6.8,276872957.0
+South Korea,Korean,35,6.71,316460557.0
+Germany,German,25,6.91,129098360.0
